@@ -1,6 +1,168 @@
+<!doctype html>
+<html lang="en">
+
 <head>
-<meta http-equiv="refresh" content="0; url=https://sites.google.com/view/diffimpact" />
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-129136839-1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'UA-129136839-1');
+    </script>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <!--<link rel="icon" href="../../../../favicon.ico">-->
+    <link rel="icon" href="thumbnails/shell_logo.ico">
+
+    <title>DiffImpact</title>
+
+    <!-- Bootstrap core CSS -->
+    <link href="bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom styles for this template -->
+    <link href="carousel.css" rel="stylesheet">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Roboto:300,400" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Lato" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.4.2/css/all.css" integrity="sha384-/rXc/GQVaYpyDdyxK+ecHPVYJSN9bmVFBvjA/9eOB+pb3F2w2N6fc5qB9Ew5yIns" crossorigin="anonymous">
 </head>
+
 <body>
-Redirecting to <a href="https://sites.google.com/view/diffimpact">https://sites.google.com/view/diffimpact</a>...
+
+    <main role="main">
+
+        <div class="main text-center">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12 text-center">
+                        <!--<h1 class="display-4">Michelle Guo</h1>-->
+                        <h2>DiffImpact: Differentiable Rendering and Identification of Impact Sounds</h2>
+                        <br>
+                        <div class="row text-center">
+                            <div class="col-md-3">
+                                <a href="https://samuelpclarke.com/">Samuel Clarke</a>
+                                <br>Stanford University
+                            </div>
+                            <div class="col-md-3">
+                                <a>Negin Heravi</a>
+                                <br>Stanford University
+                            </div>
+                            <div class="col-md-3">
+                                <a>Mark Rau</a>
+                                <br>Stanford University
+                            </div>
+                            <div class="col-md-3">
+                                <a>Ruohan Gao</a>
+                                <br>Stanford University
+                            </div>
+                        </div>
+                        <br>
+                        <div class="row">
+                            <div class="col-md-4">
+                                <a href="https://jiajunwu.com/">Jiajun Wu</a>
+                                <br>Stanford University
+                            </div>
+                            <div class="col-md-4">
+                                <a>Doug James</a>
+                                <br>Stanford University
+                            </div>
+                            <div class="col-md-4">
+                                <a>Jeannette Bohg</a>
+                                <br>Stanford University
+                            </div>
+                        </div>
+                        <br><br>
+                        <!-- <div class="row">
+                            <div class="col-md-12 text-center">
+                                [<a href="">arXiv</a>]
+                                [<a href="guo2020osf.pdf">PDF</a>]
+                                [<a href="https://youtu.be/NtR7xgxSL1U">Video</a>]
+                                [<a href="">Code (Coming Soon!)</a>]
+                            </div>
+                        </div> -->
+                        <div class="row">
+                            <div class="col-md-4"></div>
+                            <div class="col-md-2">
+                                <!-- <a href="https://arxiv.org/abs/2012.08503"><i class="fas fa-file-pdf"
+                                        style="font-size:48px;color:black"></i></a> -->
+                                <a href="https://openreview.net/pdf?id=wVIqlSqKu2D">
+                                    <img width="48" height="48" src="./osf/assets/paper_icon.png" alt="">
+                                </a>
+                                <br>Paper
+                            </div>
+                            <!-- <div class="col-md-2">
+                                <a href="https://youtu.be/NtR7xgxSL1U"><i class="fab fa-youtube"
+                                        style="font-size:48px;color:black"></i></a>
+                                <br>Video
+                            </div> -->
+                            <div class="col-md-2">
+                                <a href=""><i class="fab fa-github" style="font-size:48px;color:black" aria-hidden="true"></i></a>
+                                <br>Code
+                            </div>
+                            <div class="col-md-4"></div>
+                        </div>
+                        <br>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container" id="research">
+            <hr>
+            <h4 class="my-4 text-center">Abstract</h4>
+            Rigid objects make distinctive sounds during manipulation. These sounds are a function of object features, such as shape and material, and of contact forces during manipulation. Being able to infer from sound an object's acoustic properties, how it is being manipulated, and what events it is participating in could augment and complement what robots can perceive from vision, especially in case of occlusion, low visual resolution, poor lighting, or blurred focus. Annotations on sound data are rare. Therefore, existing inference systems mostly include a sound renderer in the loop, and use analysis-by-synthesis to optimize for object acoustic properties. Optimizing parameters with respect to a non-differentiable renderer is slow and hard to scale to complex scenes. We present DiffImpact, a fully differentiable model for sounds rigid objects make during impacts, based on physical principles of impact forces, rigid object vibration, and other acoustic effects. Its differentiability enables gradient-based, efficient joint inference of acoustic properties of the objects and characteristics and timings of each individual impact. DiffImpact can also be plugged in as the decoder of an autoencoder, and trained end-to-end on real audio data, so that the encoder can learn to solve the inverse problem in a self-supervised way. Experiments demonstrate that our model's physics-based inductive biases make it more resource efficient and expressive than state-of-the-art pure learning-based alternatives, on both forward rendering of impact sounds and inverse tasks such as acoustic property inference and blind source separation of impact sounds.
+            <br><br>
+            <hr>
+            <div class="col-md-12 text-center">
+                <h4 class="my-4">Technical Video</h4>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/mnfzQeBUw6A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <br>
+            <hr>
+            <div>
+                <h4 class="my-4 text-center">BibTex</h4>
+                <p id="citation">
+                    <!--@article{guo2020osf,<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;title={Object-Centric Neural Scene Rendering},<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;author={Guo, Michelle and Fathi, Alireza and Wu, Jiajun and Funkhouser,
+                    Thomas},<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;journal={arXiv preprint arXiv:2012.08503},<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;year={2020}<br>
+                    }-->
+                    @inproceedings{clarke2021diffimpact,<br>
+					&nbsp;&nbsp;&nbsp;&nbsp;title={DiffImpact: Differentiable Rendering and Identification of Impact Sounds},<br>
+					&nbsp;&nbsp;&nbsp;&nbsp;author={Samuel Clarke and Negin Heravi and Mark Rau and Ruohan Gao and Jiajun Wu and Doug James and Jeannette Bohg},<br>
+					&nbsp;&nbsp;&nbsp;&nbsp;booktitle={5th Annual Conference on Robot Learning},<br>
+					&nbsp;&nbsp;&nbsp;&nbsp;year={2021}<br>
+					}
+                </p>
+            </div>
+
+            <!-- FOOTER -->
+            <footer class="container">
+                <p class="float-left">Last updated November 4, 2021</p>
+                <p class="float-right"><a href="https://www.shellguo.com/osf/#">Back to top</a></p>
+                <!--<p>&copy; 2017-2018 Company, Inc. &middot; <a target="new" href="#">Privacy</a> &middot; <a target="new" href="#">Terms</a></p>-->
+            </footer>
+    </div></main>
+
+    <!-- Bootstrap core JavaScript
+================================================== -->
+    <!-- Placed at the end of the document so the pages load faster -->
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"
+        integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN"
+        crossorigin="anonymous"></script>
+    <script>window.jQuery || document.write('<script src="../../assets/js/vendor/jquery-slim.min.js"><\/script>')</script>
+    <script src="../../assets/js/vendor/popper.min.js"></script>
+    <script src="../../dist/js/bootstrap.min.js"></script>
+    <!-- Just to make our placeholder images work. Don't actually copy the next line! -->
+    <script src="../../assets/js/vendor/holder.min.js"></script>
 </body>
+
+</html>
