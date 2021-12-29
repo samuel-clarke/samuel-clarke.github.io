@@ -203,6 +203,10 @@ section.resume-section .resume-item .resume-logo {
   }
 }
 
+#corl2021img {
+  background-image: url("/img/research/DiffImpact.png");
+}
+
 #icra2019img {
   background-image: url("/img/research/pellets_predictions2.png");
 }
@@ -225,6 +229,10 @@ section.resume-section .resume-item .resume-logo {
 
 #final16703img {
   background-image: url("/img/projects/predictive_architecture.png");
+}
+
+#googleBrain {
+  background-image: url("/img/industry/googleAI.png");
 }
 
 #cmuGRA {

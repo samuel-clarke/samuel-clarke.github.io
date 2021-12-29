@@ -67,9 +67,9 @@
           <li class="nav-item">
             <a class="nav-link js-scroll-trigger" href="#education">Education</a>
           </li>
-          <li class="nav-item">
+          <!--<li class="nav-item">
             <a class="nav-link js-scroll-trigger" href="#interests">Interests</a>
-          </li>
+          </li>-->
         </ul>
       </div>
     </nav>
@@ -81,9 +81,9 @@
           <h1 class="mb-0">Samuel
             <span class="text-primary">Clarke</span>
           </h1>
-          <div class="subheading mb-5">5000 Forbes Ave · Pittsburgh, PA 15213 · spclarke [at] stanford [dot] edu
+          <div class="subheading mb-5">353 Serra Mall · Stanford, CA 94305 · spclarke [at] stanford [dot] edu
           </div>
-          <p class="lead mb-5">I'm a Graduate Research Assistant in Carnegie Mellon's <a href="https://www.ri.cmu.edu" target="_blank">Robotics Institute</a>, co-advised by Professors <a href="http://www.cs.cmu.edu/~cga/" target="_blank">Chris Atkeson</a> and <a href="https://www.ri.cmu.edu/ri-faculty/oliver-kroemer/" target="_blank">Oliver Kroemer</a>. Recently, my <a class="js-scroll-trigger" href="#research">research</a> has been in 
+          <p class="lead mb-5">I am a PhD Student in Stanford University's <a href="https://www.ri.cmu.edu" target="_blank">Computer Science Department</a>, advised by Professor <a href="https://jiajunwu.com/" target="_blank">Jiajun Wu</a>. Previously, I was a Graduate Research Assistant in Carnegie Mellon's <a href="https://www.ri.cmu.edu" target="_blank">Robotics Institute</a>, co-advised by Professors <a href="http://www.cs.cmu.edu/~cga/" target="_blank">Chris Atkeson</a> and <a href="https://www.ri.cmu.edu/ri-faculty/oliver-kroemer/" target="_blank">Oliver Kroemer</a>. Recently, my <a class="js-scroll-trigger" href="#research">research</a> has been in 
           the realm of learning for manipulation, especially how robots can use sound during manipulation.</p>
           <div class="social-icons">
             <a href="https://scholar.google.com/citations?user=qfHceIAAAAAJ" target="_blank">
@@ -107,10 +107,63 @@
 
           <div class="resume-item d-flex flex-column flex-md-row mb-5">
             <div class="resume-content mr-auto">
-              <h3 class="mb-0">Learning to Predict the Effects of Scooping Granular Materials from Local Height Maps</h3>
-              <div class="subheading">Samuel Clarke, Christopher G. Atkeson, and Oliver Kroemer</div>
-              <div class="subheading mb-1"><i>Submitted</i> to <a href="https://www.icra2019.org" target="_blank">International Conference on Robotics and Automation (ICRA) 2019</a></div>
-              <p>A deep learning-based data-driven model predicts the effects of a scooping operation on a granular material. From an input surface height map and the parameters of a scooping action, our model predicts both the mass scooped and the resulting surface height map of the material.</p>
+              <h3 class="mb-0">DiffImpact: Differentiable Rendering and Identification of Impact Sounds</h3>
+              <div class="subheading">Samuel Clarke, Negin Heravi, <a href="https://ccrma.stanford.edu/~mrau/" target="_blank">Mark Rau</a>, 
+                <a href="https://ai.stanford.edu/~rhgao/" target="_blank">Ruohan Gao</a>, <a href="https://jiajunwu.com/" target="_blank">Jiajun Wu</a>, 
+                <a href="https://graphics.stanford.edu/~djames/" target="_blank">Doug James</a>, and <a href="https://web.stanford.edu/~bohg/" target="_blank">Jeannette Bohg</a></div>
+              <div class="subheading">Presented at <a href="http://www.robot-learning.org/home" target="_blank">Conference on Robot Learning (CoRL) 2021</a></div>
+              <div class="subheading mb-1">
+                  <ul class="list-inline dev-icons">
+                    <li class="list-inline-item">
+                        <a href="files/clarkeCorl2021.pdf" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Download PDF"><i class="far fa-file-pdf"></i></a>
+                      </li>
+                      <li class="list-inline-item">
+                        <a href="files/clarkeCorl2021Supplementary.zip" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Download Supplementary Materials"><i class="far fa-file-archive"></i></a>
+                      </li>
+                      <li class="list-inline-item">
+                          <a class="shadow-shallow" aria-describedby="popover587727" container="body" data-container="body" data-toggle="popover" data-placement="bottom" data-html="true" data-content="<pre>@inproceedings{
+                            clarke2021diffimpact,
+                            title={DiffImpact: Differentiable Rendering and Identification of Impact Sounds},
+                            author={Samuel Clarke and Negin Heravi and Mark Rau and Ruohan Gao and Jiajun Wu and Doug James and Jeannette Bohg},
+                            booktitle={5th Annual Conference on Robot Learning },
+                            year={2021},
+                            url={https://openreview.net/forum?id=wVIqlSqKu2D}
+                            }</pre>" data-original-title="" title="BibTeX"><i class="fas fa-quote-right"></i></a>
+                    </li>
+                    <li class="list-inline-item">
+                      <a href="https://youtu.be/mnfzQeBUw6A" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Watch demo video"><i class="fab fa-youtube"></i></a>
+                    </li>
+                    <!--<li class="list-inline-item">
+                        <a href="https://github.com/iamlab-cmu/granularAudioCoRL2018" target="_blank" data-toggle="tooltip" data-placement="bottom" title="View source code"><i class="fab fa-github"></i></a>
+                    </li>-->
+                  </ul>
+                </div>
+              <p>Differentiable physics-based models provide a useful bias for learning from impact sounds to solve both forward and backward problems on impact audio. We show we can both infer models from data in the wild, and then use these models to perform source separation better than generic learning-based alternatives.</p>
+            </div>
+            <div class="resume-date text-md-right" id="corl2021img"></div>
+          </div>
+
+          <div class="resume-item d-flex flex-column flex-md-row mb-5">
+            <div class="resume-content mr-auto">
+              <h3 class="mb-0">Robot Learning for Manipulation of Granular Materials Using Vision and Sound</h3>
+              <div class="subheading">Samuel Clarke (in collaboration with <a href="http://traversrhodes.com" target="_blank">Travers Rhodes</a> and advisors <a href="http://www.cs.cmu.edu/~cga/" target="_blank">Christopher G. Atkeson</a> and <a href="https://www.ri.cmu.edu/ri-faculty/oliver-kroemer/" target="_blank">Oliver Kroemer</a>)</div>
+              <div class="subheading">CMU Masters in Robotics Thesis 2019</a></div>
+              <div class="subheading mb-1">
+                  <ul class="list-inline dev-icons">
+                    <li class="list-inline-item">
+                        <a href="files/clarkeMastersThesis2019.pdf" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Download PDF"><i class="far fa-file-pdf"></i></a>
+                      </li>
+                      <li class="list-inline-item">
+                          <a class="shadow-shallow" aria-describedby="popover587727" container="body" data-container="body" data-toggle="popover" data-placement="bottom" data-html="true" data-content="<pre>@mastersthesis{clarke2019robot,
+                            title={Robot learning for manipulation of granular materials using vision and sound},
+                            author={Clarke, Samuel},
+                            year={2019},
+                            school={Carnegie Mellon University}
+                          }</pre>" data-original-title="" title="BibTeX"><i class="fas fa-quote-right"></i></a>
+                        </li>
+                  </ul>
+                </div>
+              <p>Deep learning-based data-driven models can both predict the effects of a scooping operation on a granular material using vision and can learn to use audio for feedback on scooping and pouring granular materials.</p>
             </div>
             <div class="resume-date text-md-right" id="icra2019img"></div>
           </div>
@@ -118,7 +171,7 @@
           <div class="resume-item d-flex flex-column flex-md-row mb-5">
             <div class="resume-content mr-auto">
               <h3 class="mb-0">Learning Audio Feedback for Estimating Amount and Flow of Granular Material</h3>
-              <div class="subheading">Samuel Clarke, <a href="http://traversrhodes.com" target="_blank">Travers Rhodes</a>, Christopher G. Atkeson, and Oliver Kroemer</div>
+              <div class="subheading">Samuel Clarke, <a href="http://traversrhodes.com" target="_blank">Travers Rhodes</a>, <a href="http://www.cs.cmu.edu/~cga/" target="_blank">Christopher G. Atkeson</a>, and <a href="https://www.ri.cmu.edu/ri-faculty/oliver-kroemer/" target="_blank">Oliver Kroemer</a></div>
               <div class="subheading">Presented at <a href="http://www.robot-learning.org/home" target="_blank">Conference on Robot Learning (CoRL) 2018</a></div>
               <div class="subheading mb-1">
                   <ul class="list-inline dev-icons">
@@ -150,7 +203,7 @@
           <div class="resume-item d-flex flex-column flex-md-row mb-5">
             <div class="resume-content mr-auto">
               <h3 class="mb-0">NaturalMotion: Exploring Gesture Controls for Visualizing Time-Evolving Graphs</h3>
-              <div class="subheading">Samuel Clarke, Nathan Dass, and Polo Chau</div>
+              <div class="subheading">Samuel Clarke, <a href="http://www.nathandass.me/" target="_blank">Nathan Dass</a>, and <a href="https://www.cc.gatech.edu/~dchau/" target="_blank">Polo Chau</a></div>
               <div class="subheading">Presented at <a href="http://ieeevis.org/year/2016/info/vis-welcome/welcome" target="_blank">VIS 2016</a></div>
               <div class="subheading mb-1">
                   <ul class="list-inline dev-icons">
@@ -178,7 +231,7 @@
           <div class="resume-item d-flex flex-column flex-md-row">
             <div class="resume-content mr-auto">
               <h3 class="mb-0">LatentGesture: Active User Authentication through Background Touch Analysis</h3>
-              <div class="subheading">Premkumar Saravanan, Samuel Clarke, Polo Chau, and Hongyuan Zha</div>
+              <div class="subheading">Premkumar Saravanan, Samuel Clarke, <a href="https://www.cc.gatech.edu/~dchau/" target="_blank">Polo Chau</a>, and <a href="https://sds.cuhk.edu.cn/en/teacher/65" target="_blank">Hongyuan Zha</a></div>
               <div class="subheading">Presented at <a href="http://chchi2014.icachi.org/zh" target="_blank">Chinese CHI 2014</a></div>
               <div class="subheading mb-1">
                   <ul class="list-inline dev-icons">
@@ -260,6 +313,19 @@
 
           <div class="resume-item d-flex flex-column flex-md-row mb-5">
             <div class="resume-content mr-auto">
+              <h3 class="mb-0">Machine Learning Intern</h3>
+              <div class="subheading mb-3"><a href="https://autoroboto.io/" target="_blank">Autoroboto</a> at <a href="https://research.google/teams/brain/" target="_blank">Google Brain</a></div>
+                <ul>
+                  <li>Developed deep learning-based methods to extract feedback and detect anomalies from audio, with applications in industrial automation.</li>
+                </ul>
+            </div>
+            <div class="resume-logo text-md-right" id="googleBrain">
+              <span class="text-primary">May 2019 - August 2019</span>
+            </div>
+          </div>
+
+          <div class="resume-item d-flex flex-column flex-md-row mb-5">
+            <div class="resume-content mr-auto">
               <h3 class="mb-0">Graduate Research Assistant</h3>
               <div class="subheading mb-3"><a href="https://www.cmu.edu" target="_blank">Carnegie Mellon University</a> (co-advised by Chris Atkeson and Oliver Kroemer)</div>
                 <ul>
@@ -270,7 +336,7 @@
                 </ul>
             </div>
             <div class="resume-logo text-md-right" id="cmuGRA">
-              <span class="text-primary">November 2017 - Present</span>
+              <span class="text-primary">November 2017 - May 2019</span>
             </div>
           </div>
 
@@ -401,6 +467,17 @@
 
           <div class="resume-item d-flex flex-column flex-md-row mb-5">
             <div class="resume-content mr-auto">
+              <h3 class="mb-0">Stanford University</h3>
+              <div class="subheading mb-3">Doctor of Philosophy</div>
+              <div>Computer Science</div>
+            </div>
+            <div class="resume-logo text-md-right" id="stanford">
+              <span class="text-primary">September 2019 - Present</span>
+            </div>
+          </div>
+
+          <div class="resume-item d-flex flex-column flex-md-row mb-5">
+            <div class="resume-content mr-auto">
               <h3 class="mb-0">Carnegie Mellon University</h3>
               <div class="subheading mb-3">Master of Science</div>
               <div>Robotics</div>
@@ -419,7 +496,7 @@
               <p>GPA: 4.0/4.0</p>
             </div>
             <div class="resume-date text-md-right" id="gtBS">
-              <span class="text-primary">August 2002 - May 2006</span>
+              <span class="text-primary">August 2012 - May 2016</span>
             </div>
           </div>
 
@@ -428,10 +505,10 @@
 
       <hr class="m-0">
 
-      <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="interests">
+      <!--<section class="resume-section p-3 p-lg-5 d-flex flex-column" id="interests">
         <div class="my-auto">
           <h2 class="mb-5">Interests</h2>
-          <p>I work out year round, but when the weather picks up in the summer, I play tennis at a ~3.5 level. I've also enjoyed casual day hiking trips in many state and national parks across the country. For me, outdoor experiences are great for not only socializing but also seeking solitude.</p>
+          <p>I exercise year round, but when the weather picks up in the summer, I play tennis at a ~3.5 level. I've also enjoyed casual day hiking trips in many state and national parks across the country.</p>
           <p>I try to learn as much as I can about other cultures through both local experiences and travel. I'm almost fluent in Spanish and beginning to learn German.
             I've visited over 16 countries (including New Zealand, Canada, Ecuador, Peru, Haiti, Ireland, France, The Netherlands, Germany, Luxembourg, Switzerland, Liechtenstein, Austria, Kenya, Egypt, and Jordan).
             I also enjoy social dancing such as swing, salsa, bachata, and merengue, though part of the appeal of dancing is how challenging it is to me - I'm not a natural by any means.
@@ -441,7 +518,7 @@
             My philosophy is that presentation is just as important as substance, so I make a point of laying things out in some artistic-looking way. I'd say my main specialtes are key lime pie and pollo desmechado.
           </p>
         </div>
-      </section>
+      </section>-->
 
     </div>
 
