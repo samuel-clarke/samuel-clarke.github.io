@@ -251,6 +251,10 @@ section.resume-section .resume-item .resume-logo {
   background-image: url("/img/industry/spaceXLogo.png");
 }
 
+#stanford {
+  background-image: url("/img/industry/stanfordLogo.png");
+}
+
 #urGT {
   background-image: url("/img/industry/gtLogo.png");
 }
