@@ -50,7 +50,7 @@
     },
     "devDependencies": {
         "autoprefixer": "10.3.7",
-        "browser-sync": "2.27.5",
+        "browser-sync": "^2.29.1",
         "chokidar": "3.5.2",
         "concurrently": "6.3.0",
         "gulp": "^4.0.2",
@@ -58,7 +58,7 @@
         "prettier": "2.4.1",
         "pug": "3.0.2",
         "sass": "1.43.2",
-        "shelljs": "0.8.4",
+        "shelljs": "^0.8.5",
         "upath": "2.0.1"
     }
 }

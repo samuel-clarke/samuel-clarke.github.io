@@ -1,6 +1,6 @@
 /*!
  * Start Bootstrap - Resume v7.0.4 (https://startbootstrap.com/theme/resume)
- * Copyright 2013-2021 Start Bootstrap
+ * Copyright 2013-2023 Start Bootstrap
  * Licensed under MIT (https://github.com/BlackrockDigital/startbootstrap-resume/blob/master/LICENSE)
  */
 
@@ -191,6 +191,10 @@ section.resume-section .resume-item .resume-logo {
     padding-bottom: 3rem !important;
   }
 }
+#cvpr2023img {
+  background-image: url("/img/research/RealImpact.jpg");
+}
+
 #corl2021img {
   background-image: url("/img/research/DiffImpact.png");
 }
