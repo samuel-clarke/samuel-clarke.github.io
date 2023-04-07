@@ -223,6 +223,10 @@ section.resume-section .resume-item .resume-logo {
   background-image: url("/img/projects/predictive_architecture.png");
 }
 
+#adobe {
+  background-image: url("/img/industry/adobe.png");
+}
+
 #googleBrain {
   background-image: url("/img/industry/googleAI.png");
 }
