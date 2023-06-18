@@ -268,3 +268,69 @@ h3 {
 .template-creator {
     font-weight: 400;
 }
+
+#demo-img-0 {
+    display: inline-block;
+}
+
+.demo-img {
+    display: none;
+    max-width: 100%;
+}
+
+.audio-wrap {
+    display: none;
+}
+
+.demo-wrap {
+    position: relative;
+}
+
+#demo-label {
+    position: absolute;
+    bottom: 10px;
+    left: 132px;
+    font-size: 14px;
+    font-family: 'Courier New', Courier, monospace;
+    color: #fff;
+}
+
+.img-container {
+    display: inline-block;
+    position: relative;
+    text-align: center;
+    color: white;
+}
+  
+/* Bottom right text */
+.bottom-right {
+    position: absolute;
+    bottom: 8px;
+    right: 8px;
+    font-size: 48px;
+    font-weight: 500;
+}
+
+.video {
+    max-width: 100%;
+}
+
+.gif {
+    max-width: 100%;
+}
+
+@media screen and (max-width: 800px) {
+    .header-links {
+        display: none;
+    }
+
+    #color-mode-wrap {
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .color-mode {
+        align-self: flex-end;
+    }
+}
