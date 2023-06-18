@@ -146,7 +146,7 @@
             </div>
             <div class="demo-wrap">
                 <div>
-                    <img class="demo-img" id="demo-img-0" src="./soundfield/base_max.png" width="560" />
+                    <img class="demo-img" id="demo-img-0" src="./soundfield/base_smoothed.png" width="560" />
                     <img class="demo-img" id="demo-img-1" src="./soundfield/ortho_FINAL_0.png" width="560" />
                     <img class="demo-img" id="demo-img-2" src="./soundfield/ortho_FINAL_2.png" width="560" />
                     <img class="demo-img" id="demo-img-3" src="./soundfield/ortho_FINAL_3.png" width="560" />
@@ -155,11 +155,11 @@
                     <div id="demo-label"></div>
                 </div>
                 <div class="audio-wrap">
-                    <audio id="audio-1" src="./soundfield/deconvolved0.wav"></audio>
-                    <audio id="audio-2" src="./soundfield/deconvolved1.wav"></audio>
-                    <audio id="audio-3" src="./soundfield/deconvolved2.wav"></audio>
-                    <audio id="audio-4" src="./soundfield/deconvolved3.wav"></audio>
-                    <audio id="audio-5" src="./soundfield/deconvolved4.wav"></audio>
+                    <audio preload="auto" id="audio-1" src="./soundfield/deconvolved0.wav"></audio>
+                    <audio preload="auto" id="audio-2" src="./soundfield/deconvolved1.wav"></audio>
+                    <audio preload="auto" id="audio-3" src="./soundfield/deconvolved2.wav"></audio>
+                    <audio preload="auto" id="audio-4" src="./soundfield/deconvolved3.wav"></audio>
+                    <audio preload="auto" id="audio-5" src="./soundfield/deconvolved4.wav"></audio>
                 </div>
             </div>
         </div>
@@ -230,6 +230,7 @@
             let y = (e.clientY - rect.top) / rect.height * 100;
 
             let selected_area = 0;
+            audio_label = "";
 
             hover_areas.forEach(hover_area => {
                 if (x >= hover_area.xmin && x <= hover_area.xmax && y >= hover_area.ymin && y <= hover_area.ymax) {
@@ -252,6 +253,12 @@
                 document.getElementById("demo-label").innerText = audio_label;
 
                 display_img = selected_area;
+
+                if (selected_area > 0) {
+                    document.body.style.cursor = "pointer";
+                } else {
+                    document.body.style.cursor = "auto";
+                }
             }
         }
 
