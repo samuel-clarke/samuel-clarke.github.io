@@ -132,9 +132,36 @@
         <div class="section" id="video">
             <h2 class="section-title">Video</h2>
             <iframe width="560" height="315" src="https://www.youtube.com/embed/GQpdFihVEE4"
-            title="YouTube video player" frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowfullscreen></iframe>
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen></iframe>
+        </div>
+        <div class="section" id="abstract">
+            <h2 class="section-title">Demo</h2>
+            <div class="demo-text">
+                <i class="demo-icon fa-solid fa-music"></i>
+                <span>Click on any of the highlighted microphone locations (yellow) to hear an example
+                    sound</span>
+                <i class="demo-icon fa-solid fa-music"></i>
+            </div>
+            <div class="demo-wrap">
+                <div>
+                    <img class="demo-img" id="demo-img-0" src="./soundfield/base_max.png" width="560" />
+                    <img class="demo-img" id="demo-img-1" src="./soundfield/ortho_FINAL_0.png" width="560" />
+                    <img class="demo-img" id="demo-img-2" src="./soundfield/ortho_FINAL_2.png" width="560" />
+                    <img class="demo-img" id="demo-img-3" src="./soundfield/ortho_FINAL_3.png" width="560" />
+                    <img class="demo-img" id="demo-img-4" src="./soundfield/ortho_FINAL_4.png" width="560" />
+                    <img class="demo-img" id="demo-img-5" src="./soundfield/ortho_FINAL_1.png" width="560" />
+                    <div id="demo-label"></div>
+                </div>
+                <div class="audio-wrap">
+                    <audio id="audio-1" src="./soundfield/deconvolved0.wav"></audio>
+                    <audio id="audio-2" src="./soundfield/deconvolved1.wav"></audio>
+                    <audio id="audio-3" src="./soundfield/deconvolved2.wav"></audio>
+                    <audio id="audio-4" src="./soundfield/deconvolved3.wav"></audio>
+                    <audio id="audio-5" src="./soundfield/deconvolved4.wav"></audio>
+                </div>
+            </div>
         </div>
         <div class="section" id="bibtex">
             <h2 class="section-title">BibTex</h2>
@@ -156,6 +183,91 @@
             document.body.classList.toggle("light");
             document.body.classList.toggle("dark");
         })
+
+        const img_ids = [0, 1, 2, 3, 4, 5]
+        const hover_areas = [{
+            xmin: 35,
+            xmax: 50,
+            ymin: 50,
+            ymax: 60,
+            img_id: 1,
+            audio_label: "X: 69 | Y: 69 | Z: 69"
+        }, {
+            xmin: 55,
+            xmax: 65,
+            ymin: 1,
+            ymax: 10,
+            img_id: 2,
+            audio_label: "X: 28 | Y: 28 | Z: 28"
+        }, {
+            xmin: 60,
+            xmax: 70,
+            ymin: 45,
+            ymax: 55,
+            img_id: 3,
+            audio_label: "X: 120 | Y: 120 | Z: 120"
+        }, {
+            xmin: 32,
+            xmax: 42,
+            ymin: 17,
+            ymax: 30,
+            img_id: 4,
+            audio_label: "X: 9 | Y: 9 | Z: 9"
+        }, {
+            xmin: 50,
+            xmax: 55,
+            ymin: 20,
+            ymax: 30,
+            img_id: 5,
+            audio_label: "X: 11 | Y: 11 | Z: 11"
+        }];
+        let display_img = hover_areas[0].img_id;
+        let audio_label = "";
+
+        const getHoverArea = (e) => {
+            let rect = e.target.getBoundingClientRect();
+            let x = (e.clientX - rect.left) / rect.width * 100;
+            let y = (e.clientY - rect.top) / rect.height * 100;
+
+            let selected_area = 0;
+
+            hover_areas.forEach(hover_area => {
+                if (x >= hover_area.xmin && x <= hover_area.xmax && y >= hover_area.ymin && y <= hover_area.ymax) {
+                    selected_area = hover_area.img_id;
+                    audio_label = hover_area.audio_label;
+                }
+            });
+
+            return selected_area;
+        }
+
+        const hoverfn = (e) => {
+            let selected_area = getHoverArea(e);
+
+            if (selected_area !== display_img) {
+                img_ids.forEach(img_id => {
+                    document.getElementById(`demo-img-${img_id}`).style.display = "none";
+                })
+                document.getElementById(`demo-img-${selected_area}`).style.display = "inline-block";
+                document.getElementById("demo-label").innerText = audio_label;
+
+                display_img = selected_area;
+            }
+        }
+
+        const clickfn = (e) => {
+            let selected_area = getHoverArea(e);
+
+            if (selected_area > 0) {
+                document.getElementById(`audio-${selected_area}`).play();
+            }
+        }
+
+        img_ids.forEach(img_id => {
+            document.getElementById(`demo-img-${img_id}`).addEventListener('mousemove', hoverfn);
+            document.getElementById(`demo-img-${img_id}`).addEventListener('click', clickfn);
+        });
+
     </script>
 </body>
 
