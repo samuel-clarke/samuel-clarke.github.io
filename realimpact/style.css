@@ -78,9 +78,9 @@ h2 {
 }
 
 h3 {
-    font-size: 22px;
-    margin-top: 10px;
-    margin-bottom: 10px;
+    font-size: 24px;
+    margin-bottom: 20px;
+    font-weight: 300;
 }
 
 .abstract-text {
@@ -312,6 +312,14 @@ h3 {
 .img-container {
     display: inline-block;
     position: relative;
+    text-align: center;
+    color: white;
+}
+
+.img-container-right {
+    display: inline-block;
+    position: relative;
+    right: 9%;
     text-align: center;
     color: white;
 }
