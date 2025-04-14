@@ -191,6 +191,14 @@ section.resume-section .resume-item .resume-logo {
     padding-bottom: 3rem !important;
   }
 }
+#neurips2023img {
+  background-image: url("/img/research/SoundCam.png");
+}
+
+#corl2023img {
+  background-image: url("/img/research/RoboCook.png");
+}
+
 #cvpr2023img {
   background-image: url("/img/research/RealImpact.jpg");
 }
