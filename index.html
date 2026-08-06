@@ -1,684 +1,445 @@
 <!DOCTYPE html>
 <html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Samuel Clarke</title>
+  <link rel="stylesheet" href="css/style.css">
 
-  <head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-19722788-1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'UA-19722788-1');
+  </script>
+</head>
+<body>
 
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-19722788-1"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+<nav class="topnav">
+  <div class="topnav-inner">
+    <a href="#about" class="brand">Samuel Clarke</a>
+    <div class="topnav-links">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+    </div>
+  </div>
+</nav>
 
-      gtag('config', 'UA-19722788-1');
-    </script>
+<main>
 
+  <section id="about" class="hero">
+    <div class="hero-text">
+      <h1>Samuel Clarke</h1>
+      <p class="contact">353 Serra Mall &middot; Stanford, CA 94305 &middot; spclarke [at] stanford [dot] edu</p>
+      <p>I am a PhD Student in Stanford University's <a href="https://cs.stanford.edu" target="_blank" rel="noopener">Computer Science Department</a>, advised by Professor <a href="https://jiajunwu.com/" target="_blank" rel="noopener">Jiajun Wu</a>. Previously, I was a Graduate Research Assistant in Carnegie Mellon's <a href="https://www.ri.cmu.edu" target="_blank" rel="noopener">Robotics Institute</a>, co-advised by Professors <a href="http://www.cs.cmu.edu/~cga/" target="_blank" rel="noopener">Chris Atkeson</a> and <a href="https://www.ri.cmu.edu/ri-faculty/oliver-kroemer/" target="_blank" rel="noopener">Oliver Kroemer</a>. Recently, my <a href="#research">research</a> has been in the realm of learning for manipulation, especially how robots can use sound during manipulation.</p>
+      <p class="social">
+        <a href="https://scholar.google.com/citations?user=qfHceIAAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+        &middot;
+        <a href="https://www.linkedin.com/in/samuelpclarke/" target="_blank" rel="noopener">LinkedIn</a>
+        &middot;
+        <a href="https://github.com/samuel-clarke" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </div>
+    <img class="hero-photo" src="img/profile.jpg" alt="Samuel Clarke">
+  </section>
 
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="">
-    <meta name="author" content="">
+  <section id="research">
+    <h2>Research</h2>
 
-    <title>Samuel Clarke</title>
-
-    <!-- Bootstrap core CSS -->
-    <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- Custom fonts for this template -->
-    <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet">
-    <link href="vendor/fontawesome-free/css/all.min.css" rel="stylesheet">
-    <!--<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css" integrity="sha384-UHRtZLI+pbxtHCWp1t77Bi1L4ZtiqrqD80Kn4Z8NTSRyMA2Fd33n5dQ8lWUE00s/" crossorigin="anonymous">-->
-
-    <!-- Custom styles for this template -->
-    <link href="css/resume.min.css" rel="stylesheet">
-
-    <!-- Academicons-->
-    <link rel="stylesheet" href="academicons-1.8.6/css/academicons.min.css"/>
-
-  </head>
-
-  <body id="page-top">
-
-    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
-      <a class="navbar-brand js-scroll-trigger" href="#page-top">
-        <span class="d-block d-lg-none">Samuel Clarke</span>
-        <span class="d-none d-lg-block">
-          <img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="img/profile.jpg" alt="Profile photo">
-        </span>
-      </a>
-      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarSupportedContent">
-        <ul class="navbar-nav">
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#about">About</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#research">Research</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#projects">Projects</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#experience">Experience</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#education">Education</a>
-          </li>
-          <!--<li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#interests">Interests</a>
-          </li>-->
-        </ul>
-      </div>
-    </nav>
-
-    <div class="container-fluid p-0">
-
-      <section class="resume-section p-3 p-lg-5 d-flex d-column" id="about">
-        <div class="my-auto">
-          <h1 class="mb-0">Samuel
-            <span class="text-primary">Clarke</span>
-          </h1>
-          <div class="subheading mb-5">353 Serra Mall · Stanford, CA 94305 · spclarke [at] stanford [dot] edu
-          </div>
-          <p class="lead mb-5">I am a PhD Student in Stanford University's <a href="https://www.ri.cmu.edu" target="_blank">Computer Science Department</a>, advised by Professor <a href="https://jiajunwu.com/" target="_blank">Jiajun Wu</a>. Previously, I was a Graduate Research Assistant in Carnegie Mellon's <a href="https://www.ri.cmu.edu" target="_blank">Robotics Institute</a>, co-advised by Professors <a href="http://www.cs.cmu.edu/~cga/" target="_blank">Chris Atkeson</a> and <a href="https://www.ri.cmu.edu/ri-faculty/oliver-kroemer/" target="_blank">Oliver Kroemer</a>. Recently, my <a class="js-scroll-trigger" href="#research">research</a> has been in 
-          the realm of learning for manipulation, especially how robots can use sound during manipulation.</p>
-          <div class="social-icons">
-            <a href="https://scholar.google.com/citations?user=qfHceIAAAAAJ" target="_blank">
-              <i class="ai ai-google-scholar"></i>
-            </a>
-            <a href="https://www.linkedin.com/in/samuelpclarke/" target="_blank">
-              <i class="fab fa-linkedin-in"></i>
-            </a>
-            <a href="https://github.com/samuel-clarke" target="_blank">
-              <i class="fab fa-github"></i>
-            </a>
-          </div>
+    <article class="pub">
+      <img src="img/research/HearingAnythingAnywhere.jpg" alt="">
+      <div class="pub-body">
+        <h3>Hearing Anything Anywhere</h3>
+        <p class="authors"><a href="https://masonlwang.com/" target="_blank" rel="noopener">Mason Wang*</a>, <a href="https://jp.linkedin.com/in/rsawata" target="_blank" rel="noopener">Ryosuke Sawata*</a>, Samuel Clarke, <a href="https://ruohangao.github.io/" target="_blank" rel="noopener">Ruohan Gao</a>, <a href="https://elliottwu.com/" target="_blank" rel="noopener">Shangzhe Wu</a>, and <a href="https://jiajunwu.com/" target="_blank" rel="noopener">Jiajun Wu</a></p>
+        <p class="venue"><a href="https://cvpr.thecvf.com/Conferences/2024" target="_blank" rel="noopener">CVPR 2024</a></p>
+        <div class="links">
+          <a href="https://arxiv.org/pdf/2406.07532" target="_blank" rel="noopener">[pdf]</a>
+          <a href="https://www.youtube.com/watch?v=Cv9oOFVXem4" target="_blank" rel="noopener">[video]</a>
+          <a href="https://masonlwang.com/hearinganythinganywhere/" target="_blank" rel="noopener">[site]</a>
+          <details class="bib"><summary>[bib]</summary><pre>@inproceedings{wang2024hearing,
+  title={Hearing anything anywhere},
+  author={Wang, Mason Long and Sawata, Ryosuke and Clarke, Samuel and Gao, Ruohan and Wu, Shangzhe and Wu, Jiajun},
+  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition},
+  pages={11790--11799},
+  year={2024}
+}</pre></details>
         </div>
-      </section>
+        <p>We collect a dataset of real Room Impulse Responses (RIRs) from four rooms, then introduce a new Novel Viewpoint Acoustic Synthesis method based on differentiable audio rendering. Our method uses physics-based biases to achieve practical sample efficiency, only requiring RIRs to be measured at roughly 12 distinct locations in the room.</p>
+      </div>
+    </article>
 
-      <hr class="m-0">
+    <article class="pub">
+      <img src="img/research/SoundCam.png" alt="">
+      <div class="pub-body">
+        <h3>SoundCam: A Dataset for Finding Humans Using Room Acoustics</h3>
+        <p class="authors"><a href="https://masonlwang.com/" target="_blank" rel="noopener">Mason Wang*</a>, Samuel Clarke*, <a href="http://juiwang.com/" target="_blank" rel="noopener">Jui-Hsien Wang</a>, <a href="https://ruohangao.github.io/" target="_blank" rel="noopener">Ruohan Gao</a>, and <a href="https://jiajunwu.com/" target="_blank" rel="noopener">Jiajun Wu</a></p>
+        <p class="venue"><a href="https://nips.cc/Conferences/2023/CallForDatasetsBenchmarks" target="_blank" rel="noopener">NeurIPS Datasets &amp; Benchmarks 2023</a></p>
+        <div class="links">
+          <a href="https://arxiv.org/pdf/2311.03517.pdf" target="_blank" rel="noopener">[pdf]</a>
+          <a href="https://www.youtube.com/watch?v=HAhJLgj8maI" target="_blank" rel="noopener">[video]</a>
+          <a href="https://masonlwang.com/soundcam/" target="_blank" rel="noopener">[site]</a>
+          <details class="bib"><summary>[bib]</summary><pre>@inproceedings{wang2023soundcam,
+  title={SoundCam: A Dataset for Finding Humans Using Room Acoustics},
+  author={Wang, Mason Long and Clarke, Samuel and Wang, Jui-Hsien and Gao, Ruohan and Wu, Jiajun},
+  booktitle={Thirty-seventh Conference on Neural Information Processing Systems Datasets and Benchmarks Track},
+  year={2023}
+}</pre></details>
+        </div>
+        <p>We record thousands of room impulse responses and music clips in different real rooms with humans standing in different positions in the room. Learning-based models can use these minute differences in the room's acoustics to track, identify, or detect humans in the room. Our data can be used to develop more robust and sample-efficient methods, with applications in home assistants, security, and robotics.</p>
+      </div>
+    </article>
 
-      <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="research">
-        <div class="my-auto">
-          <h2 class="mb-5">Research</h2>
+    <article class="pub">
+      <img src="img/research/RoboCook.png" alt="">
+      <div class="pub-body">
+        <h3>RoboCook: Long-Horizon Elasto-Plastic Object Manipulation with Diverse Tools</h3>
+        <p class="authors"><a href="https://hshi74.github.io/" target="_blank" rel="noopener">Haochen Shi*</a>, <a href="http://hxu.rocks/" target="_blank" rel="noopener">Huazhe Xu*</a>, Samuel Clarke, <a href="https://yunzhuli.github.io/" target="_blank" rel="noopener">Yunzhu Li</a>, and <a href="https://jiajunwu.com/" target="_blank" rel="noopener">Jiajun Wu</a></p>
+        <p class="venue"><strong>Best Systems Paper</strong> at <a href="https://www.corl2023.org/" target="_blank" rel="noopener">CoRL 2023</a></p>
+        <div class="links">
+          <a href="https://arxiv.org/pdf/2306.14447.pdf" target="_blank" rel="noopener">[pdf]</a>
+          <a href="https://hshi74.github.io/robocook/" target="_blank" rel="noopener">[site]</a>
+          <details class="bib"><summary>[bib]</summary><pre>@inproceedings{shi2023robocook,
+  title={RoboCook: Long-Horizon Elasto-Plastic Object Manipulation with Diverse Tools},
+  author={Haochen Shi and Huazhe Xu and Samuel Clarke and Yunzhu Li and Jiajun Wu},
+  booktitle={7th Annual Conference on Robot Learning},
+  year={2023}
+}</pre></details>
+        </div>
+        <p>We introduce a framework for accomplishing long-horizon tasks in soft-body manipulation and show that it can learn to make dumplings with a variety of tools, with very little training data for each tool. We also show that our framework can learn to use tools to achieve other tasks in soft-body manipulation, such as shaping dough into target shapes, autonomously selecting tools for each step of the task.</p>
+      </div>
+    </article>
 
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">Hearing Anything Anywhere</h3>
-              <div class="subheading"><a href="https://masonlwang.com/" target="_blank">Mason Wang*</a>, <a href="https://jp.linkedin.com/in/rsawata" target="_blank">Ryosuke Sawata*</a>, Samuel Clarke,
-                <a href="https://ruohangao.github.io/" target="_blank">Ruohan Gao</a>, <a href="https://elliottwu.com/" target="_blank">Shangzhe Wu</a>, and <a href="https://jiajunwu.com/" target="_blank">Jiajun Wu</a></div>
-              <div class="subheading"><a href="https://cvpr.thecvf.com/Conferences/2024" target="_blank">IEEE International Conference on Computer Vision and Pattern Recognition (CVPR) 2024</a></div>
-              <div class="subheading mb-1">
-                  <ul class="list-inline dev-icons">
-                    <li class="list-inline-item">
-                        <a href="https://arxiv.org/pdf/2406.07532" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Download PDF"><i class="far fa-file-pdf"></i></a>
-                      </li>
-                      <li class="list-inline-item">
-                          <a class="shadow-shallow" aria-describedby="popover587727" container="body" data-container="body" data-toggle="popover" data-placement="bottom" data-html="true" data-content="<pre>@inproceedings{wang2024hearing,
-                            title={Hearing anything anywhere},
-                            author={Wang, Mason Long and Sawata, Ryosuke and Clarke, Samuel and Gao, Ruohan and Wu, Shangzhe and Wu, Jiajun},
-                            booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition},
-                            pages={11790--11799},
-                            year={2024}
-                          }</pre>" data-original-title="" title="BibTeX"><i class="fas fa-quote-right"></i></a>
-                    </li>
-                    <li class="list-inline-item">
-                      <a href="https://www.youtube.com/watch?v=Cv9oOFVXem4" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Watch demo video"><i class="fab fa-youtube"></i></a>
-                    </li>
-                    <li class="list-inline-item">
-                        <a href="https://masonlwang.com/hearinganythinganywhere/" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Visit project website"><i class="fas fa-external-link-alt"></i></a>
-                    </li>
-                  </ul>
-                </div>
-              <p>We collect a dataset of real Room Impulse Responses (RIRs) from four rooms, then introduce a new Novel Viewpoint Acoustic Synthesis method based on differentiable
-                audio rendering. Our method uses physics-based biases to achieve practical sample efficiency, only requiring RIRs to be measured at roughly 12 distinct locations in the room.
-              </p>
-            </div>
-            <div class="resume-date text-md-right" id="cvpr2024img"></div>
-          </div>
+    <article class="pub">
+      <img src="img/research/RealImpact.jpg" alt="">
+      <div class="pub-body">
+        <h3>RealImpact: A Dataset of Impact Sound Fields for Real Objects</h3>
+        <p class="authors">Samuel Clarke, <a href="https://ruohangao.github.io/" target="_blank" rel="noopener">Ruohan Gao</a>, <a href="https://masonlwang.com/" target="_blank" rel="noopener">Mason Wang</a>, <a href="https://ccrma.stanford.edu/~mrau/" target="_blank" rel="noopener">Mark Rau</a>, <a href="https://www.linkedin.com/in/julia-xu-709167127" target="_blank" rel="noopener">Julia Xu</a>, <a href="http://juiwang.com/" target="_blank" rel="noopener">Jui-Hsien Wang</a>, <a href="https://graphics.stanford.edu/~djames/" target="_blank" rel="noopener">Doug James</a>, and <a href="https://jiajunwu.com/" target="_blank" rel="noopener">Jiajun Wu</a></p>
+        <p class="venue"><strong>Highlight</strong> at <a href="https://cvpr2023.thecvf.com/" target="_blank" rel="noopener">CVPR 2023</a></p>
+        <div class="links">
+          <a href="https://arxiv.org/pdf/2306.09944.pdf" target="_blank" rel="noopener">[pdf]</a>
+          <a href="https://www.youtube.com/embed/OeZMeze-oIs" target="_blank" rel="noopener">[video]</a>
+          <a href="https://samuelpclarke.com/realimpact/" target="_blank" rel="noopener">[site]</a>
+          <details class="bib"><summary>[bib]</summary><pre>@inproceedings{clarke2023realimpact,
+  title={RealImpact: A Dataset of Impact Sound Fields for Real Objects},
+  author={Samuel Clarke and Ruohan Gao and Mason Wang and Mark Rau and Julia Xu and Jui-Hsien Wang and Doug L. James and Jiajun Wu},
+  booktitle={Proceedings of the IEEE International Conference on Computer Vision and Pattern Recognition},
+  year={2023}
+}</pre></details>
+        </div>
+        <p>We collect 150,000 annotated recordings of impacts of 50 everyday objects, recorded from 600 distinct microphone locations. We show how our data can be used to tune and validate acoustic simulations, or used directly in interesting downstream audio and audiovisual tasks.</p>
+      </div>
+    </article>
 
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">SoundCam: A Dataset for Finding Humans Using Room Acoustics</h3>
-              <div class="subheading"><a href="https://masonlwang.com/" target="_blank">Mason Wang*</a>, Samuel Clarke*, <a href="http://juiwang.com/" target="_blank">Jui-Hsien Wang</a>,
-                <a href="https://ruohangao.github.io/" target="_blank">Ruohan Gao</a>, and <a href="https://jiajunwu.com/" target="_blank">Jiajun Wu</a></div>
-              <div class="subheading"><a href="https://nips.cc/Conferences/2023/CallForDatasetsBenchmarks" target="_blank">Conference on Neural Information Processing Systems (NeurIPS) Datasets & Benchmarks 2023</a></div>
-              <div class="subheading mb-1">
-                  <ul class="list-inline dev-icons">
-                    <li class="list-inline-item">
-                        <a href="https://arxiv.org/pdf/2311.03517.pdf" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Download PDF"><i class="far fa-file-pdf"></i></a>
-                      </li>
-                      <li class="list-inline-item">
-                          <a class="shadow-shallow" aria-describedby="popover587727" container="body" data-container="body" data-toggle="popover" data-placement="bottom" data-html="true" data-content="<pre>@inproceedings{wang2023soundcam,
-                            title={SoundCam: A Dataset for Finding Humans Using Room Acoustics},
-                            author={Wang, Mason Long and Clarke, Samuel and Wang, Jui-Hsien and Gao, Ruohan and Wu, Jiajun},
-                            booktitle={Thirty-seventh Conference on Neural Information Processing Systems Datasets and Benchmarks Track},
-                            year={2023}
-                        }</pre>" data-original-title="" title="BibTeX"><i class="fas fa-quote-right"></i></a>
-                    </li>
-                    <li class="list-inline-item">
-                      <a href="https://www.youtube.com/watch?v=HAhJLgj8maI" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Watch demo video"><i class="fab fa-youtube"></i></a>
-                    </li>
-                    <li class="list-inline-item">
-                        <a href="https://masonlwang.com/soundcam/" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Visit project website"><i class="fas fa-external-link-alt"></i></a>
-                    </li>
-                  </ul>
-                </div>
-              <p>We record thousands of room impulse responses and music clips in different real rooms with humans standing in different positions in the room. Learning-based models can use these minute differences in the room's acoustics to track, identify, or detect humans in the room.
-                Our data can be used to develop more robust and sample-efficient methods, with applications in home assistants, security, and robotics.
-              </p>
-            </div>
-            <div class="resume-date text-md-right" id="neurips2023img"></div>
-          </div>
+    <article class="pub">
+      <img src="img/research/DiffImpact.png" alt="">
+      <div class="pub-body">
+        <h3>DiffImpact: Differentiable Rendering and Identification of Impact Sounds</h3>
+        <p class="authors">Samuel Clarke, Negin Heravi, <a href="https://ccrma.stanford.edu/~mrau/" target="_blank" rel="noopener">Mark Rau</a>, <a href="https://ruohangao.github.io/" target="_blank" rel="noopener">Ruohan Gao</a>, <a href="https://jiajunwu.com/" target="_blank" rel="noopener">Jiajun Wu</a>, <a href="https://graphics.stanford.edu/~djames/" target="_blank" rel="noopener">Doug James</a>, and <a href="https://web.stanford.edu/~bohg/" target="_blank" rel="noopener">Jeannette Bohg</a></p>
+        <p class="venue"><strong>Oral</strong> at <a href="https://sites.google.com/robot-learning.org/corl2021" target="_blank" rel="noopener">CoRL 2021</a></p>
+        <div class="links">
+          <a href="files/clarkeCorl2021.pdf" target="_blank" rel="noopener">[pdf]</a>
+          <a href="files/clarkeCorl2021Supplementary.zip" target="_blank" rel="noopener">[supp]</a>
+          <a href="https://youtu.be/mnfzQeBUw6A" target="_blank" rel="noopener">[video]</a>
+          <a href="https://github.com/samuel-clarke/diffimpact" target="_blank" rel="noopener">[code]</a>
+          <details class="bib"><summary>[bib]</summary><pre>@inproceedings{clarke2021diffimpact,
+  title={DiffImpact: Differentiable Rendering and Identification of Impact Sounds},
+  author={Samuel Clarke and Negin Heravi and Mark Rau and Ruohan Gao and Jiajun Wu and Doug James and Jeannette Bohg},
+  booktitle={5th Annual Conference on Robot Learning},
+  year={2021},
+  url={https://openreview.net/forum?id=wVIqlSqKu2D}
+}</pre></details>
+        </div>
+        <p>Differentiable physics-based models provide a useful bias for learning from impact sounds to solve both forward and backward problems on impact audio. We show we can both infer models from data in the wild, and then use these models to perform source separation better than generic learning-based alternatives.</p>
+      </div>
+    </article>
 
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">RoboCook: Long-Horizon Elasto-Plastic Object Manipulation with Diverse Tools</h3>
-              <div class="subheading"><a href="https://hshi74.github.io/" target="_blank">Haochen Shi*</a>, <a href="http://hxu.rocks/" target="_blank">Huazhe Xu*</a>, Samuel Clarke, 
-                <a href="https://yunzhuli.github.io/" target="_blank">Yunzhu Li</a>, and <a href="https://jiajunwu.com/" target="_blank">Jiajun Wu</a></div>
-              <div class="subheading"><strong>Best Systems Paper</strong> at <a href="https://www.corl2023.org/" target="_blank">Conference on Robot Learning (CoRL) 2023</a></div>
-              <div class="subheading mb-1">
-                  <ul class="list-inline dev-icons">
-                    <li class="list-inline-item">
-                        <a href="https://arxiv.org/pdf/2306.14447.pdf" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Download PDF"><i class="far fa-file-pdf"></i></a>
-                      </li>
-                      <li class="list-inline-item">
-                          <a class="shadow-shallow" aria-describedby="popover587727" container="body" data-container="body" data-toggle="popover" data-placement="bottom" data-html="true" data-content="<pre>@inproceedings{shi2023robocook,
-                            title={RoboCook: Long-Horizon Elasto-Plastic Object Manipulation with Diverse Tools},
-                            author={Haochen Shi and Huazhe Xu and Samuel Clarke and Yunzhu Li and Jiajun Wu},
-                            booktitle={7th Annual Conference on Robot Learning},
-                            year={2023}
-                            }</pre>" data-original-title="" title="BibTeX"><i class="fas fa-quote-right"></i></a>
-                    </li>
-                    <li class="list-inline-item">
-                        <a href="https://hshi74.github.io/robocook/" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Visit project website"><i class="fas fa-external-link-alt"></i></a>
-                    </li>
-                  </ul>
-                </div>
-              <p>We introduce a framework for accomplishing long-horizon tasks in soft-body manipulation and show that it can learn to make dumplings with a variety of tools, with very little training data for each tool.
-                We also show that our framework can learn to use tools to achieve other tasks in soft-body manipulation, such as shaping dough into target shapes, autonomously selecting tools for each step of the task.
-              </p>
-            </div>
-            <div class="resume-date text-md-right" id="corl2023img"></div>
-          </div>
+    <article class="pub">
+      <img src="img/research/pellets_predictions2.png" alt="">
+      <div class="pub-body">
+        <h3>Robot Learning for Manipulation of Granular Materials Using Vision and Sound</h3>
+        <p class="authors">Samuel Clarke (in collaboration with <a href="http://traversrhodes.com" target="_blank" rel="noopener">Travers Rhodes</a> and advisors <a href="http://www.cs.cmu.edu/~cga/" target="_blank" rel="noopener">Christopher G. Atkeson</a> and <a href="https://www.ri.cmu.edu/ri-faculty/oliver-kroemer/" target="_blank" rel="noopener">Oliver Kroemer</a>)</p>
+        <p class="venue">CMU Masters in Robotics Thesis 2019</p>
+        <div class="links">
+          <a href="files/clarkeMastersThesis2019.pdf" target="_blank" rel="noopener">[pdf]</a>
+          <details class="bib"><summary>[bib]</summary><pre>@mastersthesis{clarke2019robot,
+  title={Robot learning for manipulation of granular materials using vision and sound},
+  author={Clarke, Samuel},
+  year={2019},
+  school={Carnegie Mellon University}
+}</pre></details>
+        </div>
+        <p>Deep learning-based data-driven models can both predict the effects of a scooping operation on a granular material using vision and can learn to use audio for feedback on scooping and pouring granular materials.</p>
+      </div>
+    </article>
 
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">RealImpact: A Dataset of Impact Sound Fields for Real Objects</h3>
-              <div class="subheading">Samuel Clarke, <a href="https://ruohangao.github.io/" target="_blank">Ruohan Gao</a>, <a href="https://masonlwang.com/" target="_blank">Mason Wang</a>,
-                <a href="https://ccrma.stanford.edu/~mrau/" target="_blank">Mark Rau</a>, <a href="https://www.linkedin.com/in/julia-xu-709167127" target="_blank">Julia Xu</a>,
-                <a href="http://juiwang.com/" target="_blank">Jui-Hsien Wang</a>, <a href="https://graphics.stanford.edu/~djames/" target="_blank">Doug James</a>,
-                and <a href="https://jiajunwu.com/" target="_blank">Jiajun Wu</a></div>
-              <div class="subheading"><strong>Highlighted</strong> at <a href="https://cvpr2023.thecvf.com/" target="_blank">IEEE International Conference on Computer Vision and Pattern Recognition (CVPR) 2023</a></div>
-              <div class="subheading mb-1">
-                  <ul class="list-inline dev-icons">
-                    <li class="list-inline-item">
-                        <a href="https://arxiv.org/pdf/2306.09944.pdf" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Download PDF"><i class="far fa-file-pdf"></i></a>
-                      </li>
-                      <li class="list-inline-item">
-                          <a class="shadow-shallow" aria-describedby="popover587727" container="body" data-container="body" data-toggle="popover" data-placement="bottom" data-html="true" data-content="<pre>@inproceedings{clarke2023realimpact,
-                            title={RealImpact: A Dataset of Impact Sound Fields for Real Objects},
-                            author={Samuel Clarke and Ruohan Gao and Mason Wang and Mark Rau and Julia Xu and Jui-Hsien Wang and Doug L. James and Jiajun Wu},
-                            booktitle={Proceedings of the IEEE International Conference on Computer Vision and Pattern Recognition},
-                            year={2023}
-                        }</pre>" data-original-title="" title="BibTeX"><i class="fas fa-quote-right"></i></a>
-                    </li>
-                    <li class="list-inline-item">
-                      <a href="https://www.youtube.com/embed/OeZMeze-oIs" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Watch demo video"><i class="fab fa-youtube"></i></a>
-                    </li>
-                    <li class="list-inline-item">
-                      <a href="https://samuelpclarke.com/realimpact/" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Visit project website"><i class="fas fa-external-link-alt"></i></a>
-                  </li>
-                  </ul>
-                </div>
-              <p>We collect 150,000 annotated recordings of impacts of 50 everyday objects, recorded from 600 distinct microphone locations. We show how our data can be used to tune and validate acoustic simulations, or used directly in interesting downstream audio and audiovisual tasks.</p>
-            </div>
-            <div class="resume-date text-md-right" id="cvpr2023img"></div>
-          </div>
-
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">DiffImpact: Differentiable Rendering and Identification of Impact Sounds</h3>
-              <div class="subheading">Samuel Clarke, Negin Heravi, <a href="https://ccrma.stanford.edu/~mrau/" target="_blank">Mark Rau</a>, 
-                <a href="https://ruohangao.github.io/" target="_blank">Ruohan Gao</a>, <a href="https://jiajunwu.com/" target="_blank">Jiajun Wu</a>, 
-                <a href="https://graphics.stanford.edu/~djames/" target="_blank">Doug James</a>, and <a href="https://web.stanford.edu/~bohg/" target="_blank">Jeannette Bohg</a></div>
-              <div class="subheading"><strong>Oral</strong> presentation at <a href="https://sites.google.com/robot-learning.org/corl2021" target="_blank">Conference on Robot Learning (CoRL) 2021</a></div>
-              <div class="subheading mb-1">
-                  <ul class="list-inline dev-icons">
-                    <li class="list-inline-item">
-                        <a href="files/clarkeCorl2021.pdf" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Download PDF"><i class="far fa-file-pdf"></i></a>
-                      </li>
-                      <li class="list-inline-item">
-                        <a href="files/clarkeCorl2021Supplementary.zip" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Download Supplementary Materials"><i class="far fa-file-archive"></i></a>
-                      </li>
-                      <li class="list-inline-item">
-                          <a class="shadow-shallow" aria-describedby="popover587727" container="body" data-container="body" data-toggle="popover" data-placement="bottom" data-html="true" data-content="<pre>@inproceedings{
-                            clarke2021diffimpact,
-                            title={DiffImpact: Differentiable Rendering and Identification of Impact Sounds},
-                            author={Samuel Clarke and Negin Heravi and Mark Rau and Ruohan Gao and Jiajun Wu and Doug James and Jeannette Bohg},
-                            booktitle={5th Annual Conference on Robot Learning },
-                            year={2021},
-                            url={https://openreview.net/forum?id=wVIqlSqKu2D}
-                            }</pre>" data-original-title="" title="BibTeX"><i class="fas fa-quote-right"></i></a>
-                    </li>
-                    <li class="list-inline-item">
-                      <a href="https://youtu.be/mnfzQeBUw6A" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Watch demo video"><i class="fab fa-youtube"></i></a>
-                    </li>
-                    <li class="list-inline-item">
-                        <a href="https://github.com/samuel-clarke/diffimpact" target="_blank" data-toggle="tooltip" data-placement="bottom" title="View source code"><i class="fab fa-github"></i></a>
-                    </li>
-                  </ul>
-                </div>
-              <p>Differentiable physics-based models provide a useful bias for learning from impact sounds to solve both forward and backward problems on impact audio. We show we can both infer models from data in the wild, and then use these models to perform source separation better than generic learning-based alternatives.</p>
-            </div>
-            <div class="resume-date text-md-right" id="corl2021img"></div>
-          </div>
-
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">Robot Learning for Manipulation of Granular Materials Using Vision and Sound</h3>
-              <div class="subheading">Samuel Clarke (in collaboration with <a href="http://traversrhodes.com" target="_blank">Travers Rhodes</a> and advisors <a href="http://www.cs.cmu.edu/~cga/" target="_blank">Christopher G. Atkeson</a> and <a href="https://www.ri.cmu.edu/ri-faculty/oliver-kroemer/" target="_blank">Oliver Kroemer</a>)</div>
-              <div class="subheading">CMU Masters in Robotics Thesis 2019</a></div>
-              <div class="subheading mb-1">
-                  <ul class="list-inline dev-icons">
-                    <li class="list-inline-item">
-                        <a href="files/clarkeMastersThesis2019.pdf" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Download PDF"><i class="far fa-file-pdf"></i></a>
-                      </li>
-                      <li class="list-inline-item">
-                          <a class="shadow-shallow" aria-describedby="popover587727" container="body" data-container="body" data-toggle="popover" data-placement="bottom" data-html="true" data-content="<pre>@mastersthesis{clarke2019robot,
-                            title={Robot learning for manipulation of granular materials using vision and sound},
-                            author={Clarke, Samuel},
-                            year={2019},
-                            school={Carnegie Mellon University}
-                          }</pre>" data-original-title="" title="BibTeX"><i class="fas fa-quote-right"></i></a>
-                        </li>
-                  </ul>
-                </div>
-              <p>Deep learning-based data-driven models can both predict the effects of a scooping operation on a granular material using vision and can learn to use audio for feedback on scooping and pouring granular materials.</p>
-            </div>
-            <div class="resume-date text-md-right" id="icra2019img"></div>
-          </div>
-
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">Learning Audio Feedback for Estimating Amount and Flow of Granular Material</h3>
-              <div class="subheading">Samuel Clarke, <a href="http://traversrhodes.com" target="_blank">Travers Rhodes</a>, <a href="http://www.cs.cmu.edu/~cga/" target="_blank">Christopher G. Atkeson</a>, and <a href="https://www.ri.cmu.edu/ri-faculty/oliver-kroemer/" target="_blank">Oliver Kroemer</a></div>
-              <div class="subheading">Presented at <a href="http://www.robot-learning.org/home" target="_blank">Conference on Robot Learning (CoRL) 2018</a></div>
-              <div class="subheading mb-1">
-                  <ul class="list-inline dev-icons">
-                    <li class="list-inline-item">
-                        <a href="files/clarkeCorl2018.pdf" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Download PDF"><i class="far fa-file-pdf"></i></a>
-                      </li>
-                      <li class="list-inline-item">
-                          <a class="shadow-shallow" aria-describedby="popover587727" container="body" data-container="body" data-toggle="popover" data-placement="bottom" data-html="true" data-content="<pre>@inproceedings{clarke2018learning,
+    <article class="pub">
+      <img src="img/research/Setup.png" alt="">
+      <div class="pub-body">
+        <h3>Learning Audio Feedback for Estimating Amount and Flow of Granular Material</h3>
+        <p class="authors">Samuel Clarke, <a href="http://traversrhodes.com" target="_blank" rel="noopener">Travers Rhodes</a>, <a href="http://www.cs.cmu.edu/~cga/" target="_blank" rel="noopener">Christopher G. Atkeson</a>, and <a href="https://www.ri.cmu.edu/ri-faculty/oliver-kroemer/" target="_blank" rel="noopener">Oliver Kroemer</a></p>
+        <p class="venue"><a href="http://www.robot-learning.org/home" target="_blank" rel="noopener">CoRL 2018</a></p>
+        <div class="links">
+          <a href="files/clarkeCorl2018.pdf" target="_blank" rel="noopener">[pdf]</a>
+          <a href="https://youtu.be/rNrjvdOb2TA" target="_blank" rel="noopener">[video]</a>
+          <a href="https://github.com/iamlab-cmu/granularAudioCoRL2018" target="_blank" rel="noopener">[code]</a>
+          <details class="bib"><summary>[bib]</summary><pre>@inproceedings{clarke2018learning,
   title={Learning Audio Feedback for Estimating Amount and Flow of Granular Material},
   author={Clarke, Samuel and Rhodes, Travers and Atkeson, Christopher G and Kroemer, Oliver},
   booktitle={Conference on Robot Learning},
   pages={529--550},
   year={2018}
-}</pre>" data-original-title="" title="BibTeX"><i class="fas fa-quote-right"></i></a>
-                    </li>
-                    <li class="list-inline-item">
-                      <a href="https://youtu.be/rNrjvdOb2TA" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Watch demo video"><i class="fab fa-youtube"></i></a>
-                    </li>
-                    <li class="list-inline-item">
-                        <a href="https://github.com/iamlab-cmu/granularAudioCoRL2018" target="_blank" data-toggle="tooltip" data-placement="bottom" title="View source code"><i class="fab fa-github"></i></a>
-                    </li>
-                  </ul>
-                </div>
-              <p>Deep learning-based data-driven models can accurately predict the amount of granular materials a robot pours or shakes, based only on audio recordings. With machine learning, we can use recordings from a $3 microphone to outperform the measurement resolution of a <a href="https://www.ati-ia.com/products/ft/ft_models.aspx?id=Axia80" target="_blank">$3,000 wrist force-torque sensor</a>.</p>
-            </div>
-            <div class="resume-date text-md-right" id="corl2018img"></div>
-          </div>
+}</pre></details>
+        </div>
+        <p>Deep learning-based data-driven models can accurately predict the amount of granular materials a robot pours or shakes, based only on audio recordings. With machine learning, we can use recordings from a $3 microphone to outperform the measurement resolution of a <a href="https://www.ati-ia.com/products/ft/ft_models.aspx?id=Axia80" target="_blank" rel="noopener">$3,000 wrist force-torque sensor</a>.</p>
+      </div>
+    </article>
 
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">NaturalMotion: Exploring Gesture Controls for Visualizing Time-Evolving Graphs</h3>
-              <div class="subheading">Samuel Clarke, <a href="http://www.nathandass.me/" target="_blank">Nathan Dass</a>, and <a href="https://www.cc.gatech.edu/~dchau/" target="_blank">Polo Chau</a></div>
-              <div class="subheading">Presented at <a href="http://ieeevis.org/year/2016/info/vis-welcome/welcome" target="_blank">VIS 2016</a></div>
-              <div class="subheading mb-1">
-                  <ul class="list-inline dev-icons">
-                    <li class="list-inline-item">
-                        <a href="files/clarkeVis2016.pdf" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Download PDF"><i class="far fa-file-pdf"></i></a>
-                      </li>
-                      <li class="list-inline-item">
-                          <a class="shadow-shallow" container="body" data-container="body" data-toggle="popover" data-placement="bottom" data-html="true" data-content="<pre>@article{clarke2016naturalmotion,
+    <article class="pub">
+      <img src="img/research/MatrixCube.png" alt="">
+      <div class="pub-body">
+        <h3>NaturalMotion: Exploring Gesture Controls for Visualizing Time-Evolving Graphs</h3>
+        <p class="authors">Samuel Clarke, <a href="http://www.nathandass.me/" target="_blank" rel="noopener">Nathan Dass</a>, and <a href="https://www.cc.gatech.edu/~dchau/" target="_blank" rel="noopener">Polo Chau</a></p>
+        <p class="venue"><a href="http://ieeevis.org/year/2016/info/vis-welcome/welcome" target="_blank" rel="noopener">VIS 2016</a></p>
+        <div class="links">
+          <a href="files/clarkeVis2016.pdf" target="_blank" rel="noopener">[pdf]</a>
+          <a href="https://youtu.be/brEo0-2Jf48" target="_blank" rel="noopener">[video]</a>
+          <details class="bib"><summary>[bib]</summary><pre>@article{clarke2016naturalmotion,
   title={NaturalMotion: Exploring gesture controls for visualizing time-evolving graphs},
   author={Clarke, Samuel and Dass, Nathan and Chau, Duen Horng Polo},
   journal={Proceedings of IEEE VIS (poster session)},
   year={2016}
-}</pre>" data-original-title="" title="BibTeX"><i class="fas fa-quote-right"></i></a>
-                      </li>
-                    <li class="list-inline-item">
-                      <a href="https://youtu.be/brEo0-2Jf48" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Watch demo video"><i class="fab fa-youtube"></i></a>
-                    </li>
-                  </ul>
-                </div>
-              <p>We took the <a href="https://aviz.fr/~bbach/cubix/Bach2014cubix.pdf" target="_blank">Matrix Cube</a>, a tool for visualizing time-evolving graphs, and developed a new 3D interface controlled by hand gestures. Gestures were captured with a <a href="https://www.leapmotion.com" target="_blank">Leap Motion device</a>.</p>
-            </div>
-            <div class="resume-date text-md-right" id="vis2016img"></div>
-          </div>
+}</pre></details>
+        </div>
+        <p>We took the <a href="https://aviz.fr/~bbach/cubix/Bach2014cubix.pdf" target="_blank" rel="noopener">Matrix Cube</a>, a tool for visualizing time-evolving graphs, and developed a new 3D interface controlled by hand gestures. Gestures were captured with a <a href="https://www.leapmotion.com" target="_blank" rel="noopener">Leap Motion device</a>.</p>
+      </div>
+    </article>
 
-          <div class="resume-item d-flex flex-column flex-md-row">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">LatentGesture: Active User Authentication through Background Touch Analysis</h3>
-              <div class="subheading">Premkumar Saravanan, Samuel Clarke, <a href="https://www.cc.gatech.edu/~dchau/" target="_blank">Polo Chau</a>, and <a href="https://sds.cuhk.edu.cn/en/teacher/65" target="_blank">Hongyuan Zha</a></div>
-              <div class="subheading">Presented at <a href="http://chchi2014.icachi.org/zh" target="_blank">Chinese CHI 2014</a></div>
-              <div class="subheading mb-1">
-                  <ul class="list-inline dev-icons">
-                    <li class="list-inline-item">
-                        <a href="files/LatentGesture.pdf" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Download PDF"><i class="far fa-file-pdf"></i></a>
-                      </li>
-                      <li class="list-inline-item">
-                      <a class="shadow-shallow" container="body" data-container="body" data-toggle="popover" data-placement="bottom" data-html="true" data-content="<pre>@inproceedings{saravanan2014latentgesture,
+    <article class="pub">
+      <img src="img/research/LatentGesture.png" alt="">
+      <div class="pub-body">
+        <h3>LatentGesture: Active User Authentication through Background Touch Analysis</h3>
+        <p class="authors">Premkumar Saravanan, Samuel Clarke, <a href="https://www.cc.gatech.edu/~dchau/" target="_blank" rel="noopener">Polo Chau</a>, and <a href="https://sds.cuhk.edu.cn/en/teacher/65" target="_blank" rel="noopener">Hongyuan Zha</a></p>
+        <p class="venue"><a href="http://chchi2014.icachi.org/zh" target="_blank" rel="noopener">Chinese CHI 2014</a></p>
+        <div class="links">
+          <a href="files/LatentGesture.pdf" target="_blank" rel="noopener">[pdf]</a>
+          <details class="bib"><summary>[bib]</summary><pre>@inproceedings{saravanan2014latentgesture,
   title={LatentGesture: Active user authentication through background touch analysis},
   author={Saravanan, Premkumar and Clarke, Samuel and Chau, Duen Horng Polo and Zha, Hongyuan},
   booktitle={Proceedings of the Second International Symposium of Chinese CHI},
   pages={110--113},
   year={2014},
   organization={ACM}
-}</pre>" data-original-title="" title="BibTeX"><i class="fas fa-quote-right"></i></a>
-                  </li>
-                  </ul>
-                </div>
-              <p>With data collected from a user's brief interactions with common UI elements, such as checkboxes and sliders, machine learning models can uniquely identify the user. Such a system could authenticate a mobile device's user continuously and seamlessly, without many of the vulnerabilities common to traditional authentication methods.</p>
-            </div>
-            <div class="resume-date text-md-right" id="chi2014img"></div>
-          </div>
-
+}</pre></details>
         </div>
+        <p>With data collected from a user's brief interactions with common UI elements, such as checkboxes and sliders, machine learning models can uniquely identify the user. Such a system could authenticate a mobile device's user continuously and seamlessly, without many of the vulnerabilities common to traditional authentication methods.</p>
+      </div>
+    </article>
 
-      </section>
+  </section>
 
-      <hr class="m-0">
+  <section id="projects">
+    <h2>Projects</h2>
 
-      <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="projects">
-        <div class="my-auto">
-          <h2 class="mb-5">Projects</h2>
-
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-              <div class="resume-content mr-auto">
-                <h3 class="mb-0">Deep Scoop</h3>
-                <div class="subheading mb-1">Final Project for <a href="http://www.cs.cmu.edu/~rsalakhu/10703/">16-703 Deep Reinforcement Learning and Control</a></div>
-                <div class="subheading mb-1">
-                  <ul class="list-inline dev-icons">
-                    <li class="list-inline-item">
-                      <a href="files/clarke16703Final.pdf" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Download PDF"><i class="far fa-file-pdf" ></i></a>
-                    </li>
-                  </ul>
-                </div>
-                <p>This project was the precursor to <a class="js-scroll-trigger" href="#icra2019img">my paper on predicting the effects of scooping</a>. I attempted to learn a scooping policy with deep reinforcement learning, posing scooping a goal mass as a Contextual Bandit Problem. I adapted different popular
-                techniques such as <a href="https://arxiv.org/abs/1509.02971" target="_blank">Actor-Critic</a> and <a href="https://link.springer.com/article/10.1007/s10479-005-5724-z" target="_blank">Cross-Entropy Method</a>. What I learned from my results was very helpful in refining my approach for my later publication.</p>
-              </div>
-              <div class="resume-date text-md-right" id="final16703img"></div>
-            </div>
-
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">CPR+ Mask</h3>
-              <div class="subheading mb-1">Finalist for Georgia Tech's <a href="https://inventureprize.gatech.edu/competition/2017" target="_blank">2017 Inventure Prize</a></div>
-              <div class="subheading mb-1">
-                <ul class="list-inline dev-icons">
-                  <!--<li class="list-inline-item">
-                    <a href="http://cprplusmask.com" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Visit project website"><i class="far fa-external-link-alt" ></i></a>
-                  </li>-->
-                  <li class="list-inline-item">
-                    <a href="https://youtu.be/3NEfcC0oHGc" target="_blank" data-toggle="tooltip" data-placement="bottom" title="Watch demo video"><i class="fab fa-youtube"></i></a>
-                  </li>
-                </ul>
-              </div>
-              <p>We designed a mask to walk an untrained rescuer through performing standard-of-care CPR to a cardiac arrest victim, in real time. The mask is equipped with sensors for monitoring the state of the victim and the quality of the CPR and uses a speaker and LEDs to give instructions and cues to the rescuer.</p>
-            </div>
-            <div class="resume-date text-md-right" id="inventure2017img"></div>
-          </div>
-
+    <article class="pub">
+      <img src="img/projects/predictive_architecture.png" alt="">
+      <div class="pub-body">
+        <h3>Deep Scoop</h3>
+        <p class="venue">Final project for <a href="http://www.cs.cmu.edu/~rsalakhu/10703/" target="_blank" rel="noopener">16-703 Deep Reinforcement Learning and Control</a></p>
+        <div class="links">
+          <a href="files/clarke16703Final.pdf" target="_blank" rel="noopener">[pdf]</a>
         </div>
+        <p>This project was the precursor to <a href="#research">my paper on predicting the effects of scooping</a>. I attempted to learn a scooping policy with deep reinforcement learning, posing scooping a goal mass as a Contextual Bandit Problem. I adapted different popular techniques such as <a href="https://arxiv.org/abs/1509.02971" target="_blank" rel="noopener">Actor-Critic</a> and <a href="https://link.springer.com/article/10.1007/s10479-005-5724-z" target="_blank" rel="noopener">Cross-Entropy Method</a>. What I learned from my results was very helpful in refining my approach for my later publication.</p>
+      </div>
+    </article>
 
-      </section>
-
-      <hr class="m-0">
-
-      <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="experience">
-        <div class="my-auto">
-          <h2 class="mb-5">Experience</h2>
-
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">Research</h3>
-              <div class="subheading mb-3"><a href="https://research.adobe.com/" target="_blank">Adobe Research</a></div>
-                <ul>
-                  <li>Synthesized datasets and developed learning-based methods for tracking object motion using sound.</li>
-                </ul>
-            </div>
-            <div class="resume-logo text-md-right" id="adobe">
-              <span class="text-primary">June 2022 - November 2022</span>
-            </div>
-          </div>
-
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">Machine Learning Intern</h3>
-              <div class="subheading mb-3"><a href="https://autoroboto.io/" target="_blank">Autoroboto</a> at <a href="https://research.google/teams/brain/" target="_blank">Google Brain</a></div>
-                <ul>
-                  <li>Developed deep learning-based methods to extract feedback and detect anomalies from audio, with applications in industrial automation.</li>
-                </ul>
-            </div>
-            <div class="resume-logo text-md-right" id="googleBrain">
-              <span class="text-primary">May 2019 - August 2019</span>
-            </div>
-          </div>
-
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">Graduate Research Assistant</h3>
-              <div class="subheading mb-3"><a href="https://www.cmu.edu" target="_blank">Carnegie Mellon University</a> (co-advised by Chris Atkeson and Oliver Kroemer)</div>
-                <ul>
-                  <li>Developed deep learning-based audio feedback framework for estimating masses for robotic pouring and scooping granular materials (<a href="#corl2018img" class="js-scroll-trigger">see Research</a>)</li>
-                  <li>Developed deep learning-based data-driven framework for predicting effects of robotic scooping granular materials (<a href="#icra2019img" class="js-scroll-trigger">see Research</a>)</li>
-                  <li>Designed and manufactured numerous parts for lab projects using SolidWorks</li>
-                  <li>Designed and trained many learning models using TensorFlow</li>
-                </ul>
-            </div>
-            <div class="resume-logo text-md-right" id="cmuGRA">
-              <span class="text-primary">November 2017 - May 2019</span>
-            </div>
-          </div>
-
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">Mechanical Engineering Intern</h3>
-              <div class="subheading mb-3"><a href="https://www.google.com/" target="_blank">Google</a></div>
-              <ul>
-                <li>Led multi-team design and implementation of an automated vision-based scanning device to ensure a secure exit of hard drives from data centers</li>
-                <li>Developed APIs for automation machines to query desired data from sources on production networks with Go, Python, and C++ communicating through JSON</li>
-              </ul>
-            </div>
-            <div class="resume-logo text-md-right" id="google2016">
-              <span class="text-primary">May 2016 - August 2016</span>
-            </div>
-          </div>
-
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">Software Engineering Intern</h3>
-              <div class="subheading mb-3"><a href="https://www.google.com/" target="_blank">Google</a></div>
-              <ul>
-                <li>Built Arduino-controlled motorized linear slide to automate Android device tests</li>
-                <li>Developed Go adapter for communicating with Arduino devices over serial</li>
-                <li>Developed tools for compiling Arduino code within company codebase</li>
-                <li>Wrote automated communications tests for Android devices, using Go and Android Java</li>
-              </ul>
-            </div>
-            <div class="resume-logo text-md-right" id="google2015">
-              <span class="text-primary">April 2015 - August 2015</span>
-            </div>
-          </div>
-
-          <div class="resume-item d-flex flex-column flex-md-row">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">Propulsion Data Science Intern</h3>
-              <div class="subheading mb-3"><a href="https://www.spacex.com">SpaceX</a></div>
-              <ul>
-                <li>Collaborated in development of an automated system to detect anomalies in telemetry sensor data from rocket engine tests, targeting a 12x reduction in human review time</li>
-                <li>Transferred legacy academic code modelling the Merlin 1D rocket engine from Fortran to Python to optimize performance of a new iteration of the engine</li>
-              </ul>
-            </div>
-            <div class="resume-logo text-md-right" id="spacex2015">
-              <span class="text-primary">January 2015 - April 2015</span>
-            </div>
-          </div>
-
-          <div class="resume-item d-flex flex-column flex-md-row">
-              <div class="resume-content mr-auto">
-                <h3 class="mb-0">Undergraduate Researcher</h3>
-                <div class="subheading mb-3"><a href="https://www.gatech.edu/">Georgia Tech</a> (advised by Polo Chau)</div>
-                <ul>
-                  <li>Developed gesture-based 3D data visualization in an Oculus Rift virtual reality environment, with demo developed in the Unity game engine (<a href="#vis2016img" class="js-scroll-trigger">see Research</a>)</li>
-                  <li>Developed method for behavioral authentication on Android featured in popular press (Engadget, Gizmodo, Yahoo, many more) (<a href="#chi2014img" class="js-scroll-trigger">see Research</a>)</li>
-                </ul>
-              </div>
-              <div class="resume-logo text-md-right" id="urGT">
-                <span class="text-primary">January 2013 - December 2016</span>
-              </div>
-          </div>
-
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-              <div class="resume-content mr-auto">
-                <h3 class="mb-0">Engineering Practicum Intern</h3>
-                <div class="subheading mb-3"><a href="https://www.google.com/" target="_blank">Google</a></div>
-                <ul>
-                  <li>Developed backend RPC infrastructure for serving feature search requests to the search bar in Google Maps Engine viewer</li>
-                  <li>Mechanical 20% project with Glass: Studied repeatability of 4-axis automated manufacturing robots through designing tests and analyzing results in MATLAB</li>
-                </ul>
-              </div>
-              <div class="resume-logo text-md-right" id="google2014">
-                <span class="text-primary">May 2014 - August 2014</span>
-              </div>
-          </div>
-
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-              <div class="resume-content mr-auto">
-                <h3 class="mb-0">Freshman Engineering Practicum Intern</h3>
-                <div class="subheading mb-3"><a href="https://www.google.com/" target="_blank">Google</a></div>
-                <ul>
-                  <li>Developed automated user interface tests for Google Play on Android</li>
-                  <li>Developed App Engine project in Python to organize and monitor test results</li>
-                  <li>20% project with Android hardware team: Designed and prototyped testing tool and façade case for unannounced products in Creo Parametric, performed mechanical tests</li>
-                </ul>
-              </div>
-              <div class="resume-logo text-md-right" id="google2013">
-                <span class="text-primary">May 2013 - August 2013</span>
-              </div>
-          </div>
-
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-              <div class="resume-content mr-auto">
-                <h3 class="mb-0">Contractor</h3>
-                <div class="subheading mb-3"><a href="https://www.salesforce.com/products/marketing-cloud/overview/" target="_blank">Salesforce Marketing Cloud</a></div>
-                <ul>
-                  <li>Prototyped HBase infrastructure and an application to efficiently move billions of records from SQL Server to Hadoop and HBase, as a feasibility study</li>
-                  <li>Worked with C#, Pig, Java, and Thrift</li>
-                </ul>
-              </div>
-              <div class="resume-logo text-md-right" id="salesforce2012">
-                <span class="text-primary">April 2012 - July 2012</span>
-              </div>
-          </div>
-
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-              <div class="resume-content mr-auto">
-                <h3 class="mb-0">Intern</h3>
-                <div class="subheading mb-3"><a href="https://en.wikipedia.org/wiki/ChaCha_(search_engine)" target="_blank">ChaCha Search</a></div>
-                <ul>
-                  <li>Data mining and analysis tasks using Hadoop, Pig, Tableau, and Excel</li>
-                  <li>Developed in-house click fraud detection algorithm which rivaled proprietary options</li>
-                </ul>
-              </div>
-              <div class="resume-logo text-md-right" id="chacha2011">
-                <span class="text-primary">September 2011 - April 2012</span>
-              </div>
-          </div>
-
+    <article class="pub">
+      <img src="img/projects/cprMask.jpg" alt="">
+      <div class="pub-body">
+        <h3>CPR+ Mask</h3>
+        <p class="venue">Finalist for Georgia Tech's <a href="https://inventureprize.gatech.edu/competition/2017" target="_blank" rel="noopener">2017 Inventure Prize</a></p>
+        <div class="links">
+          <a href="https://youtu.be/3NEfcC0oHGc" target="_blank" rel="noopener">[video]</a>
         </div>
+        <p>We designed a mask to walk an untrained rescuer through performing standard-of-care CPR to a cardiac arrest victim, in real time. The mask is equipped with sensors for monitoring the state of the victim and the quality of the CPR and uses a speaker and LEDs to give instructions and cues to the rescuer.</p>
+      </div>
+    </article>
 
-      </section>
+  </section>
 
-      <hr class="m-0">
+  <section id="experience">
+    <h2>Experience</h2>
 
-      <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="education">
-        <div class="my-auto">
-          <h2 class="mb-5">Education</h2>
+    <article class="job">
+      <div class="job-head">
+        <div class="job-title"><img class="job-logo" src="img/industry/adobe.png" alt="Adobe"><h3>Research</h3></div>
+        <span class="date">Jun 2022 &ndash; Nov 2022</span>
+      </div>
+      <p class="org"><a href="https://research.adobe.com/" target="_blank" rel="noopener">Adobe Research</a></p>
+      <ul>
+        <li>Synthesized datasets and developed learning-based methods for tracking object motion using sound.</li>
+      </ul>
+    </article>
 
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">Stanford University</h3>
-              <div class="subheading mb-3">Doctor of Philosophy</div>
-              <div>Computer Science</div>
-            </div>
-            <div class="resume-logo text-md-right" id="stanford">
-              <span class="text-primary">September 2019 - Present</span>
-            </div>
-          </div>
+    <article class="job">
+      <div class="job-head">
+        <div class="job-title"><img class="job-logo" src="img/industry/googleAI.png" alt="Google Brain"><h3>Machine Learning Intern</h3></div>
+        <span class="date">May 2019 &ndash; Aug 2019</span>
+      </div>
+      <p class="org"><a href="https://autoroboto.io/" target="_blank" rel="noopener">Autoroboto</a> at <a href="https://research.google/teams/brain/" target="_blank" rel="noopener">Google Brain</a></p>
+      <ul>
+        <li>Developed deep learning-based methods to extract feedback and detect anomalies from audio, with applications in industrial automation.</li>
+      </ul>
+    </article>
 
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">Carnegie Mellon University</h3>
-              <div class="subheading mb-3">Master of Science</div>
-              <div>Robotics</div>
-              <p>GPA: 4.17/4.33</p>
-            </div>
-            <div class="resume-logo text-md-right" id="cmuMS">
-              <span class="text-primary">August 2017 - May 2019</span>
-            </div>
-          </div>
+    <article class="job">
+      <div class="job-head">
+        <div class="job-title"><img class="job-logo" src="img/industry/cmuLogo.png" alt="Carnegie Mellon University"><h3>Graduate Research Assistant</h3></div>
+        <span class="date">Nov 2017 &ndash; May 2019</span>
+      </div>
+      <p class="org"><a href="https://www.cmu.edu" target="_blank" rel="noopener">Carnegie Mellon University</a> (co-advised by Chris Atkeson and Oliver Kroemer)</p>
+      <ul>
+        <li>Developed deep learning-based audio feedback framework for estimating masses for robotic pouring and scooping granular materials (<a href="#research">see Research</a>).</li>
+        <li>Developed deep learning-based data-driven framework for predicting effects of robotic scooping granular materials (<a href="#research">see Research</a>).</li>
+        <li>Designed and manufactured numerous parts for lab projects using SolidWorks.</li>
+        <li>Designed and trained many learning models using TensorFlow.</li>
+      </ul>
+    </article>
 
-          <div class="resume-item d-flex flex-column flex-md-row">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0">Georgia Institute of Technology</h3>
-              <div class="subheading mb-3">Bachelor of Science</div>
-              <div>Computer Science and Mechanical Engineering</div>
-              <p>GPA: 4.0/4.0</p>
-            </div>
-            <div class="resume-date text-md-right" id="gtBS">
-              <span class="text-primary">August 2012 - May 2016</span>
-            </div>
-          </div>
+    <article class="job">
+      <div class="job-head">
+        <div class="job-title"><img class="job-logo" src="img/industry/google_2015_logo.png" alt="Google"><h3>Mechanical Engineering Intern</h3></div>
+        <span class="date">May 2016 &ndash; Aug 2016</span>
+      </div>
+      <p class="org"><a href="https://www.google.com/" target="_blank" rel="noopener">Google</a></p>
+      <ul>
+        <li>Led multi-team design and implementation of an automated vision-based scanning device to ensure a secure exit of hard drives from data centers.</li>
+        <li>Developed APIs for automation machines to query desired data from sources on production networks with Go, Python, and C++ communicating through JSON.</li>
+      </ul>
+    </article>
 
-        </div>
-      </section>
+    <article class="job">
+      <div class="job-head">
+        <div class="job-title"><img class="job-logo" src="img/industry/google_2015_logo.png" alt="Google"><h3>Software Engineering Intern</h3></div>
+        <span class="date">Apr 2015 &ndash; Aug 2015</span>
+      </div>
+      <p class="org"><a href="https://www.google.com/" target="_blank" rel="noopener">Google</a></p>
+      <ul>
+        <li>Built Arduino-controlled motorized linear slide to automate Android device tests.</li>
+        <li>Developed Go adapter for communicating with Arduino devices over serial.</li>
+        <li>Developed tools for compiling Arduino code within company codebase.</li>
+        <li>Wrote automated communications tests for Android devices, using Go and Android Java.</li>
+      </ul>
+    </article>
 
-      <hr class="m-0">
+    <article class="job">
+      <div class="job-head">
+        <div class="job-title"><img class="job-logo" src="img/industry/spaceXLogo.png" alt="SpaceX"><h3>Propulsion Data Science Intern</h3></div>
+        <span class="date">Jan 2015 &ndash; Apr 2015</span>
+      </div>
+      <p class="org"><a href="https://www.spacex.com" target="_blank" rel="noopener">SpaceX</a></p>
+      <ul>
+        <li>Collaborated in development of an automated system to detect anomalies in telemetry sensor data from rocket engine tests, targeting a 12x reduction in human review time.</li>
+        <li>Transferred legacy academic code modelling the Merlin 1D rocket engine from Fortran to Python to optimize performance of a new iteration of the engine.</li>
+      </ul>
+    </article>
 
-      <!--<section class="resume-section p-3 p-lg-5 d-flex flex-column" id="interests">
-        <div class="my-auto">
-          <h2 class="mb-5">Interests</h2>
-          <p>I exercise year round, but when the weather picks up in the summer, I play tennis at a ~3.5 level. I've also enjoyed casual day hiking trips in many state and national parks across the country.</p>
-          <p>I try to learn as much as I can about other cultures through both local experiences and travel. I'm almost fluent in Spanish and beginning to learn German.
-            I've visited over 16 countries (including New Zealand, Canada, Ecuador, Peru, Haiti, Ireland, France, The Netherlands, Germany, Luxembourg, Switzerland, Liechtenstein, Austria, Kenya, Egypt, and Jordan).
-            I also enjoy social dancing such as swing, salsa, bachata, and merengue, though part of the appeal of dancing is how challenging it is to me - I'm not a natural by any means.
-          </p>
-          <p class="mb-0">
-            I cook regularly for myself, and when I have time, for other people. Cooking is both an art and a science for me - whenever I try a new recipe, I try to take some creative license with the ingredients to keep things interesting and challenging, then apply what I know about heat transfer and chemistry to cook things to perfection (ok, maybe I nerd out a little more than I realized).
-            My philosophy is that presentation is just as important as substance, so I make a point of laying things out in some artistic-looking way. I'd say my main specialtes are key lime pie and pollo desmechado.
-          </p>
-        </div>
-      </section>-->
+    <article class="job">
+      <div class="job-head">
+        <div class="job-title"><img class="job-logo" src="img/industry/gtLogo.png" alt="Georgia Tech"><h3>Undergraduate Researcher</h3></div>
+        <span class="date">Jan 2013 &ndash; Dec 2016</span>
+      </div>
+      <p class="org"><a href="https://www.gatech.edu/" target="_blank" rel="noopener">Georgia Tech</a> (advised by Polo Chau)</p>
+      <ul>
+        <li>Developed gesture-based 3D data visualization in an Oculus Rift virtual reality environment, with demo developed in the Unity game engine (<a href="#research">see Research</a>).</li>
+        <li>Developed method for behavioral authentication on Android featured in popular press (Engadget, Gizmodo, Yahoo, many more) (<a href="#research">see Research</a>).</li>
+      </ul>
+    </article>
 
-    </div>
+    <article class="job">
+      <div class="job-head">
+        <div class="job-title"><img class="job-logo" src="img/industry/google_2015_logo.png" alt="Google"><h3>Engineering Practicum Intern</h3></div>
+        <span class="date">May 2014 &ndash; Aug 2014</span>
+      </div>
+      <p class="org"><a href="https://www.google.com/" target="_blank" rel="noopener">Google</a></p>
+      <ul>
+        <li>Developed backend RPC infrastructure for serving feature search requests to the search bar in Google Maps Engine viewer.</li>
+        <li>Mechanical 20% project with Glass: studied repeatability of 4-axis automated manufacturing robots through designing tests and analyzing results in MATLAB.</li>
+      </ul>
+    </article>
 
-    <!-- Bootstrap core JavaScript -->
-    <script src="vendor/jquery/jquery.min.js"></script>
-    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <article class="job">
+      <div class="job-head">
+        <div class="job-title"><img class="job-logo" src="img/industry/google_2015_logo.png" alt="Google"><h3>Freshman Engineering Practicum Intern</h3></div>
+        <span class="date">May 2013 &ndash; Aug 2013</span>
+      </div>
+      <p class="org"><a href="https://www.google.com/" target="_blank" rel="noopener">Google</a></p>
+      <ul>
+        <li>Developed automated user interface tests for Google Play on Android.</li>
+        <li>Developed App Engine project in Python to organize and monitor test results.</li>
+        <li>20% project with Android hardware team: designed and prototyped testing tool and façade case for unannounced products in Creo Parametric, performed mechanical tests.</li>
+      </ul>
+    </article>
 
-    <!-- Plugin JavaScript -->
-    <script src="vendor/jquery-easing/jquery.easing.min.js"></script>
+    <article class="job">
+      <div class="job-head">
+        <div class="job-title"><img class="job-logo" src="img/industry/salesforceLogo.png" alt="Salesforce"><h3>Contractor</h3></div>
+        <span class="date">Apr 2012 &ndash; Jul 2012</span>
+      </div>
+      <p class="org"><a href="https://www.salesforce.com/products/marketing-cloud/overview/" target="_blank" rel="noopener">Salesforce Marketing Cloud</a></p>
+      <ul>
+        <li>Prototyped HBase infrastructure and an application to efficiently move billions of records from SQL Server to Hadoop and HBase, as a feasibility study.</li>
+        <li>Worked with C#, Pig, Java, and Thrift.</li>
+      </ul>
+    </article>
 
-    <!-- Custom scripts for this template -->
-    <script src="js/resume.min.js"></script>
+    <article class="job">
+      <div class="job-head">
+        <div class="job-title"><img class="job-logo" src="img/industry/chachaLogo.jpg" alt="ChaCha"><h3>Intern</h3></div>
+        <span class="date">Sep 2011 &ndash; Apr 2012</span>
+      </div>
+      <p class="org"><a href="https://en.wikipedia.org/wiki/ChaCha_(search_engine)" target="_blank" rel="noopener">ChaCha Search</a></p>
+      <ul>
+        <li>Data mining and analysis tasks using Hadoop, Pig, Tableau, and Excel.</li>
+        <li>Developed in-house click fraud detection algorithm which rivaled proprietary options.</li>
+      </ul>
+    </article>
 
-  </body>
+  </section>
 
+  <section id="education">
+    <h2>Education</h2>
+
+    <article class="edu">
+      <div class="job-head">
+        <div class="job-title"><img class="job-logo" src="img/industry/stanfordLogo.png" alt="Stanford University"><h3>Stanford University</h3></div>
+        <span class="date">Sep 2019 &ndash; Present</span>
+      </div>
+      <p class="org">Ph.D., Computer Science</p>
+    </article>
+
+    <article class="edu">
+      <div class="job-head">
+        <div class="job-title"><img class="job-logo" src="img/industry/cmuLogo.png" alt="Carnegie Mellon University"><h3>Carnegie Mellon University</h3></div>
+        <span class="date">Aug 2017 &ndash; May 2019</span>
+      </div>
+      <p class="org">M.S., Robotics &middot; GPA 4.17/4.33</p>
+    </article>
+
+    <article class="edu">
+      <div class="job-head">
+        <div class="job-title"><img class="job-logo" src="img/industry/gtLogo.png" alt="Georgia Tech"><h3>Georgia Institute of Technology</h3></div>
+        <span class="date">Aug 2012 &ndash; May 2016</span>
+      </div>
+      <p class="org">B.S., Computer Science and Mechanical Engineering &middot; GPA 4.0/4.0</p>
+    </article>
+
+  </section>
+
+</main>
+
+</body>
 </html>
