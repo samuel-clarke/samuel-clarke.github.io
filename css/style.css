@@ -197,23 +197,6 @@ details.bib[open] > pre {
   flex-wrap: wrap;
 }
 
-.job-title {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  min-width: 0;
-}
-
-.job-title h3 { margin: 0; }
-
-.job-logo {
-  width: 30px;
-  height: 30px;
-  object-fit: contain;
-  flex-shrink: 0;
-  display: none;
-}
-
 .date {
   color: var(--muted);
   font-size: 0.9rem;
