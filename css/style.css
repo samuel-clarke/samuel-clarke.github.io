@@ -6,9 +6,10 @@
   --border: #e5e7eb;
   --accent: #2050a0;
   --accent-hover: #16336b;
-  --badge-bg: #eef3fc;
-  --badge-fg: #1c3f7f;
-  --badge-border: #c3d4f0;
+  --accent-tint: #eef3fc;
+  --badge-bg: #fdf6e3;
+  --badge-fg: #8a6100;
+  --badge-border: #e8cf8f;
   --code-bg: #f6f8fa;
 }
 
@@ -230,6 +231,7 @@ p { margin: 0.5rem 0; }
   white-space: nowrap;
 }
 
+
 .links {
   margin: 0.45rem 0 0.5rem;
   font-size: 0.92rem;
@@ -250,7 +252,7 @@ p { margin: 0.5rem 0; }
 
 .links a:hover,
 .links summary:hover {
-  background: var(--badge-bg);
+  background: var(--accent-tint);
   color: var(--accent-hover);
   text-decoration: none;
 }
