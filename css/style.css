@@ -294,6 +294,28 @@ details.bib[open] > pre {
   flex-wrap: wrap;
 }
 
+/* Company/school mark, cropped to a compact icon and framed in a
+   uniform chip so the differing logo shapes still line up. */
+.job-title {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  min-width: 0;
+}
+
+.job-title h3 { margin: 0; }
+
+.job-logo {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  object-fit: contain;
+  padding: 3px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
 .date {
   color: var(--muted);
   font-size: 0.9rem;
