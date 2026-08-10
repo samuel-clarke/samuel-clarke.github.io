@@ -34,8 +34,9 @@
   <section id="about" class="hero">
     <div class="hero-text">
       <h1>Samuel Clarke</h1>
-      <p class="contact">353 Serra Mall &middot; Stanford, CA 94305 &middot; spclarke [at] stanford [dot] edu</p>
-      <p>I am a PhD Student in Stanford University's <a href="https://cs.stanford.edu" target="_blank" rel="noopener">Computer Science Department</a>, advised by Professor <a href="https://jiajunwu.com/" target="_blank" rel="noopener">Jiajun Wu</a>. Previously, I was a Graduate Research Assistant in Carnegie Mellon's <a href="https://www.ri.cmu.edu" target="_blank" rel="noopener">Robotics Institute</a>, co-advised by Professors <a href="http://www.cs.cmu.edu/~cga/" target="_blank" rel="noopener">Chris Atkeson</a> and <a href="https://www.ri.cmu.edu/ri-faculty/oliver-kroemer/" target="_blank" rel="noopener">Oliver Kroemer</a>. Recently, my <a href="#research">research</a> has been in the realm of learning for manipulation, especially how robots can use sound during manipulation.</p>
+      <p class="contact">Located in Palo Alto, CA<br>
+        spclarke [at] alumni [dot] stanford [dot] edu</p>
+      <p>I work at Tesla AI, on the Foundation Models team. I finished my PhD in Computer Science at <a href="https://cs.stanford.edu" target="_blank" rel="noopener">Stanford University</a> in 2025, advised by Professor <a href="https://jiajunwu.com/" target="_blank" rel="noopener">Jiajun Wu</a>. Previously, I was a Graduate Research Assistant in Carnegie Mellon's <a href="https://www.ri.cmu.edu" target="_blank" rel="noopener">Robotics Institute</a>, co-advised by Professors <a href="http://www.cs.cmu.edu/~cga/" target="_blank" rel="noopener">Chris Atkeson</a> and <a href="https://www.ri.cmu.edu/ri-faculty/oliver-kroemer/" target="_blank" rel="noopener">Oliver Kroemer</a>. My most recent <a href="#research">research</a> has been in the realm of learning for manipulation, especially how robots can use sound and tactile sensing during manipulation.</p>
       <p class="social">
         <a href="https://scholar.google.com/citations?user=qfHceIAAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
         &middot;
@@ -49,6 +50,47 @@
 
   <section id="research">
     <h2>Research</h2>
+
+    <article class="pub">
+      <img src="img/research/DexSkin.jpg" alt="">
+      <div class="pub-body">
+        <h3>DexSkin: High-Coverage Conformable Robotic Skin for Learning Contact-Rich Manipulation</h3>
+        <p class="authors"><a href="https://sdwistreich.github.io" target="_blank" rel="noopener">Suzannah Wistreich*</a>, <a href="https://baiyu-shi.github.io" target="_blank" rel="noopener">Baiyu Shi*</a>, <a href="https://s-tian.github.io" target="_blank" rel="noopener">Stephen Tian*</a>, Samuel Clarke, <a href="https://michael-nath.github.io" target="_blank" rel="noopener">Michael Nath</a>, <a href="https://www.uab.edu/engineering/mme/people/faculty/chengyi-xu" target="_blank" rel="noopener">Chengyi Xu</a>, <a href="https://profiles.stanford.edu/zhenan-bao" target="_blank" rel="noopener">Zhenan Bao</a>, and <a href="https://jiajunwu.com/" target="_blank" rel="noopener">Jiajun Wu</a></p>
+        <p class="venue"><a href="https://www.corl.org/" target="_blank" rel="noopener">CoRL 2025</a></p>
+        <div class="links">
+          <a href="https://arxiv.org/pdf/2509.18830" target="_blank" rel="noopener">[pdf]</a>
+          <a href="https://dex-skin.github.io/" target="_blank" rel="noopener">[site]</a>
+          <details class="bib"><summary>[bib]</summary><pre>@inproceedings{wistreich2025dexskin,
+  title={DexSkin: High-Coverage Conformable Robotic Skin for Learning Contact-Rich Manipulation},
+  author={Suzannah Wistreich and Baiyu Shi and Stephen Tian and Samuel Clarke and Michael Nath and Chengyi Xu and Zhenan Bao and Jiajun Wu},
+  booktitle={Conference on Robot Learning},
+  year={2025}
+}</pre></details>
+        </div>
+        <p>We introduce a soft, capacitive electronic skin that conforms to curved robotic surfaces and provides localized tactile sensing with high coverage. We show that it enables manipulation tasks requiring sensing across the whole finger, to support learning contact-rich manipulation in the real world.</p>
+      </div>
+    </article>
+
+    <article class="pub">
+      <img src="img/research/XCapture.jpg" alt="">
+      <div class="pub-body">
+        <h3>X-Capture: An Open-Source Portable Device for Multi-Sensory Learning</h3>
+        <p class="authors">Samuel Clarke, <a href="https://sdwistreich.github.io" target="_blank" rel="noopener">Suzannah Wistreich</a>, <a href="https://yanjieze.com/" target="_blank" rel="noopener">Yanjie Ze</a>, and <a href="https://jiajunwu.com/" target="_blank" rel="noopener">Jiajun Wu</a></p>
+        <p class="venue"><a href="https://iccv.thecvf.com/Conferences/2025" target="_blank" rel="noopener">ICCV 2025</a></p>
+        <div class="links">
+          <a href="https://arxiv.org/pdf/2504.02318" target="_blank" rel="noopener">[pdf]</a>
+          <a href="https://www.youtube.com/watch?v=MKEXB-TNoFs" target="_blank" rel="noopener">[video]</a>
+          <a href="https://xcapture.github.io/" target="_blank" rel="noopener">[site]</a>
+          <details class="bib"><summary>[bib]</summary><pre>@inproceedings{clarke2025xcapture,
+  title={X-Capture: An Open-Source Portable Device for Multi-Sensory Learning},
+  author={Samuel Clarke and Suzannah Wistreich and Yanjie Ze and Jiajun Wu},
+  booktitle={Proceedings of the IEEE/CVF International Conference on Computer Vision},
+  year={2025}
+}</pre></details>
+        </div>
+        <p>We design an open-source, portable, and cost-effective device for real-world multi-sensory data collection, capturing correlated RGBD images, tactile readings, and impact audio for under $1,000 in parts. We use this device to curate a dataset of 3,000 points on 500 everyday objects from diverse real-world environments, and show that both the quantity and sensory breadth of this data help in pretraining and fine-tuning multi-modal representations for object-centric tasks.</p>
+      </div>
+    </article>
 
     <article class="pub">
       <img src="img/research/HearingAnythingAnywhere.jpg" alt="">
@@ -139,7 +181,7 @@
       <div class="pub-body">
         <h3>DiffImpact: Differentiable Rendering and Identification of Impact Sounds</h3>
         <p class="authors">Samuel Clarke, Negin Heravi, <a href="https://ccrma.stanford.edu/~mrau/" target="_blank" rel="noopener">Mark Rau</a>, <a href="https://ruohangao.github.io/" target="_blank" rel="noopener">Ruohan Gao</a>, <a href="https://jiajunwu.com/" target="_blank" rel="noopener">Jiajun Wu</a>, <a href="https://graphics.stanford.edu/~djames/" target="_blank" rel="noopener">Doug James</a>, and <a href="https://web.stanford.edu/~bohg/" target="_blank" rel="noopener">Jeannette Bohg</a></p>
-        <p class="venue"><strong>Oral</strong> at <a href="https://sites.google.com/robot-learning.org/corl2021" target="_blank" rel="noopener">CoRL 2021</a></p>
+        <p class="venue"><strong>Oral Presentation</strong> at <a href="https://sites.google.com/robot-learning.org/corl2021" target="_blank" rel="noopener">CoRL 2021</a></p>
         <div class="links">
           <a href="files/clarkeCorl2021.pdf" target="_blank" rel="noopener">[pdf]</a>
           <a href="files/clarkeCorl2021Supplementary.zip" target="_blank" rel="noopener">[supp]</a>
@@ -245,18 +287,6 @@
     <h2>Projects</h2>
 
     <article class="pub">
-      <img src="img/projects/predictive_architecture.png" alt="">
-      <div class="pub-body">
-        <h3>Deep Scoop</h3>
-        <p class="venue">Final project for <a href="http://www.cs.cmu.edu/~rsalakhu/10703/" target="_blank" rel="noopener">16-703 Deep Reinforcement Learning and Control</a></p>
-        <div class="links">
-          <a href="files/clarke16703Final.pdf" target="_blank" rel="noopener">[pdf]</a>
-        </div>
-        <p>This project was the precursor to <a href="#research">my paper on predicting the effects of scooping</a>. I attempted to learn a scooping policy with deep reinforcement learning, posing scooping a goal mass as a Contextual Bandit Problem. I adapted different popular techniques such as <a href="https://arxiv.org/abs/1509.02971" target="_blank" rel="noopener">Actor-Critic</a> and <a href="https://link.springer.com/article/10.1007/s10479-005-5724-z" target="_blank" rel="noopener">Cross-Entropy Method</a>. What I learned from my results was very helpful in refining my approach for my later publication.</p>
-      </div>
-    </article>
-
-    <article class="pub">
       <img src="img/projects/cprMask.jpg" alt="">
       <div class="pub-body">
         <h3>CPR+ Mask</h3>
@@ -275,7 +305,33 @@
 
     <article class="job">
       <div class="job-head">
-        <h3>Research</h3>
+        <h3>Senior Machine Learning Engineer</h3>
+        <span class="date">August 2025 &ndash; Present</span>
+      </div>
+      <p class="org"><a href="https://www.tesla.com/AI" target="_blank" rel="noopener">Tesla AI</a></p>
+      <ul>
+        <li>On Foundation Models team.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="job-head">
+        <h3>Graduate Research Assistant</h3>
+        <span class="date">Sep 2019 &ndash; Aug 2025</span>
+      </div>
+      <p class="org"><a href="https://www.stanford.edu" target="_blank" rel="noopener">Stanford University</a> (advised by Jiajun Wu)</p>
+      <ul>
+        <li>Developed multi-modal embedding for interactive robot perception of objects (<a href="#research">see Research</a>).</li>
+        <li>Developed framework for learning robot manipulation with novel tactile sensor (<a href="#research">see Research</a>).</li>
+        <li>Developed learning-based methods for deriving object modal sound models from a dataset of real recordings of object impact sounds (<a href="#research">see Research</a>).</li>
+        <li>Developed novel automated system for collecting large datasets of real sounds from everyday objects for acoustic model benchmarking (<a href="#research">see Research</a>).</li>
+        <li>Developed methods for actively tracking humans in rooms using audio (<a href="#research">see Research</a>).</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="job-head">
+        <h3>Research Intern</h3>
         <span class="date">Jun 2022 &ndash; Nov 2022</span>
       </div>
       <p class="org"><a href="https://research.adobe.com/" target="_blank" rel="noopener">Adobe Research</a></p>
@@ -416,9 +472,9 @@
     <article class="edu">
       <div class="job-head">
         <h3>Stanford University</h3>
-        <span class="date">Sep 2019 &ndash; Present</span>
+        <span class="date">Sep 2019 &ndash; Aug 2025</span>
       </div>
-      <p class="org">Ph.D., Computer Science</p>
+      <p class="org">Ph.D., Computer Science &middot; GPA 4.21/4.3</p>
     </article>
 
     <article class="edu">
